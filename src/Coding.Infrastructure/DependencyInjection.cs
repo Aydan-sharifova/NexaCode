@@ -93,20 +93,43 @@ public static class DependencyInjection
         services.AddSingleton<IGitRepositoryService, NativeGitRepositoryService>();
         services.AddSingleton<ICacheService, MemoryCacheService>();
         services.AddScoped<IRoleService, RoleService>();
+        services.AddOptions<EmailProviderSettings>()
+            .Bind(configuration.GetSection(EmailProviderSettings.SectionName))
+            .Validate(options => new[] { "Disabled", "Brevo", "Resend", "Smtp" }
+                .Contains(options.Provider, StringComparer.OrdinalIgnoreCase),
+                "Email:Provider must be Disabled, Brevo, Resend, or Smtp.")
+            .ValidateOnStart();
         services.AddSingleton<Microsoft.Extensions.Options.IValidateOptions<SmtpSettings>, SmtpSettingsValidator>();
         services.AddOptions<SmtpSettings>()
             .Bind(configuration.GetSection(SmtpSettings.SectionName))
             .ValidateOnStart();
+        var selectedEmailProvider = configuration.GetValue<string>("Email:Provider") ?? "Disabled";
+        services.AddOptions<BrevoSettings>()
+            .Bind(configuration.GetSection(BrevoSettings.SectionName))
+            .Validate(
+                options => !string.Equals(selectedEmailProvider, "Brevo", StringComparison.OrdinalIgnoreCase) ||
+                    (!string.IsNullOrWhiteSpace(options.ApiKey) &&
+                     !string.IsNullOrWhiteSpace(options.FromEmail) &&
+                     !string.IsNullOrWhiteSpace(options.FromName) &&
+                     Uri.TryCreate(options.ClientBaseUrl, UriKind.Absolute, out _)),
+                "Email:Provider=Brevo requires Brevo:ApiKey, Brevo:FromEmail, Brevo:FromName, and an absolute Brevo:ClientBaseUrl.")
+            .ValidateOnStart();
         services.AddOptions<ResendSettings>()
             .Bind(configuration.GetSection(ResendSettings.SectionName))
             .Validate(
-                options => string.IsNullOrWhiteSpace(options.ApiKey) ||
-                    (!string.IsNullOrWhiteSpace(options.FromEmail) &&
+                options => !string.Equals(selectedEmailProvider, "Resend", StringComparison.OrdinalIgnoreCase) ||
+                    (!string.IsNullOrWhiteSpace(options.ApiKey) &&
+                     !string.IsNullOrWhiteSpace(options.FromEmail) &&
                      Uri.TryCreate(options.ClientBaseUrl, UriKind.Absolute, out _)),
-                "Configured Resend requires a from email and an absolute client base URL.")
+                "Email:Provider=Resend requires Resend:ApiKey, Resend:FromEmail, and an absolute Resend:ClientBaseUrl.")
             .ValidateOnStart();
         services.AddScoped<LoggingEmailSender>();
         services.AddScoped<SmtpEmailSender>();
+        services.AddHttpClient<BrevoEmailSender>(client =>
+        {
+            client.BaseAddress = new Uri("https://api.brevo.com/v3/");
+            client.Timeout = TimeSpan.FromSeconds(15);
+        });
         services.AddHttpClient<ResendEmailSender>(client =>
         {
             client.BaseAddress = new Uri("https://api.resend.com/");
@@ -114,14 +137,15 @@ public static class DependencyInjection
         });
         services.AddScoped<IEmailSender>(provider =>
         {
-            if (!string.IsNullOrWhiteSpace(provider
-                    .GetRequiredService<Microsoft.Extensions.Options.IOptions<ResendSettings>>()
-                    .Value.ApiKey))
-                return provider.GetRequiredService<ResendEmailSender>();
-
-            return provider.GetRequiredService<Microsoft.Extensions.Options.IOptions<SmtpSettings>>().Value.Enabled
-                ? provider.GetRequiredService<SmtpEmailSender>()
-                : provider.GetRequiredService<LoggingEmailSender>();
+            var selected = provider.GetRequiredService<Microsoft.Extensions.Options.IOptions<EmailProviderSettings>>()
+                .Value.Provider;
+            return selected.ToLowerInvariant() switch
+            {
+                "brevo" => provider.GetRequiredService<BrevoEmailSender>(),
+                "resend" => provider.GetRequiredService<ResendEmailSender>(),
+                "smtp" => provider.GetRequiredService<SmtpEmailSender>(),
+                _ => provider.GetRequiredService<LoggingEmailSender>()
+            };
         });
         services.AddScoped<IdentityPasswordService>();
         services.AddScoped<DevelopmentDataSeeder>();

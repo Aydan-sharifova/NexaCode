@@ -20,6 +20,11 @@ ASP.NET Core converts `__` to a configuration path separator. Compose maps conve
 | `Smtp__Password` | Yes | Gmail requires an app password when SMTP is enabled; never commit it |
 | `Smtp__FromEmail` | No | Verified sender address, normally matching the Gmail login |
 | `Smtp__ClientBaseUrl` | No | Public frontend origin used in verification and reset links |
+| `Email__Provider` | No | Explicit provider: `Disabled`, `Brevo`, `Resend`, or `Smtp` |
+| `Brevo__ApiKey` | Yes for Brevo | Brevo transactional API key; keep only in the backend secret store |
+| `Brevo__FromEmail` | No | Brevo verified sender address |
+| `Brevo__FromName` | No | Sender display name |
+| `Brevo__ClientBaseUrl` | No | Public frontend origin used in Brevo verification and reset links |
 | `AI__Provider` | No | Use `Ollama` (or the equivalent `OpenAICompatible`) |
 | `OpenAICompatible__BaseUrl` | No | Ollama/vLLM OpenAI-compatible `/v1/` base URL |
 | `OpenAICompatible__Model` | No | Local or self-hosted model name |
@@ -31,6 +36,20 @@ ASP.NET Core converts `__` to a configuration path separator. Compose maps conve
 | `Execution__DotNetImage` | No | Fixed .NET SDK runtime image used by the local Docker sandbox |
 
 Validate configuration in a staging environment. Do not log environment dumps. Restrict secret-read permissions to the deployment identity, audit access, and rotate database, Redis, JWT, SMTP, and AI credentials independently.
+
+## Production Brevo API
+
+For cloud deployments, Brevo's HTTPS API avoids SMTP-port and SMTP-IP authorization issues. Set these backend-only variables in the deployment platform, then redeploy:
+
+```text
+Email__Provider=Brevo
+Brevo__ApiKey=YOUR_BREVO_API_KEY
+Brevo__FromEmail=noreply@YOUR_VERIFIED_DOMAIN
+Brevo__FromName=NexaCode
+Brevo__ClientBaseUrl=https://YOUR_FRONTEND_DOMAIN
+```
+
+The sender address and its domain must be verified in Brevo. Remove stale `Resend__*` variables when selecting Brevo so only one provider configuration remains active.
 
 ## Local Gmail SMTP
 

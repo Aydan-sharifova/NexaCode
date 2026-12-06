@@ -47,6 +47,11 @@ internal static class EnvironmentFile
         MapAlias("SMTP_FROM_EMAIL", "Smtp__FromEmail");
         MapAlias("SMTP_FROM_NAME", "Smtp__FromName");
         MapAlias("FRONTEND_ORIGIN", "Smtp__ClientBaseUrl");
+        MapAlias("EMAIL_PROVIDER", "Email__Provider");
+        MapAlias("BREVO_API_KEY", "Brevo__ApiKey");
+        MapAlias("BREVO_FROM_EMAIL", "Brevo__FromEmail");
+        MapAlias("BREVO_FROM_NAME", "Brevo__FromName");
+        MapAlias("FRONTEND_ORIGIN", "Brevo__ClientBaseUrl");
         MapAlias("RESEND_API_KEY", "Resend__ApiKey");
         MapAlias("RESEND_FROM_EMAIL", "Resend__FromEmail");
         MapAlias("FRONTEND_ORIGIN", "Resend__ClientBaseUrl");
