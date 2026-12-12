@@ -12,7 +12,7 @@ public sealed class OpenAiCompatibleOptions
     public string BaseUrl { get; init; } = "http://localhost:11434/v1/";
     public string Model { get; init; } = "qwen2.5-coder:1.5b";
     public string VisionModel { get; init; } = string.Empty;
-    public string ApiKey { get; init; } = "ollama";
+    public string ApiKey { get; init; } = string.Empty;
     public int MaxOutputTokens { get; init; } = 2_048;
     public double Temperature { get; init; } = 0.1;
 }

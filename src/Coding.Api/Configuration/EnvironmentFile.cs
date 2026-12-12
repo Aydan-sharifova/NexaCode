@@ -64,6 +64,9 @@ internal static class EnvironmentFile
         MapAlias("OPENAI_COMPATIBLE_MODEL", "OpenAICompatible__Model");
         MapAlias("OPENAI_COMPATIBLE_VISION_MODEL", "OpenAICompatible__VisionModel");
         MapAlias("OPENAI_COMPATIBLE_API_KEY", "OpenAICompatible__ApiKey");
+        // Ollama Cloud documents OLLAMA_API_KEY as the standard secret name.
+        // Keep it server-side and map it only into the provider configuration.
+        MapAlias("OLLAMA_API_KEY", "OpenAICompatible__ApiKey");
         MapAlias("OPENAI_COMPATIBLE_MAX_OUTPUT_TOKENS", "OpenAICompatible__MaxOutputTokens");
         MapAlias("OPENAI_COMPATIBLE_TEMPERATURE", "OpenAICompatible__Temperature");
         MapAlias("EXECUTION_ENABLED", "Execution__Enabled");
