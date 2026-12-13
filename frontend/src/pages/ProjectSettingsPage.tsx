@@ -6,6 +6,7 @@ import { useToast } from "../contexts/ToastContext";
 import { ProjectFormDialog } from "../features/projects/ProjectFormDialog";
 import {
   useChangeMemberRole,
+  useAddRegisteredMember,
   useDeleteProject,
   useExtendProjectDeadline,
   useInviteMember,
@@ -18,6 +19,7 @@ import {
 } from "../features/projects/hooks";
 import type { ProjectInput, ProjectRole } from "../features/projects/types";
 import { useAuth } from "../hooks/useAuth";
+import { useUserSearch } from "../features/users/useUserSearch";
 
 export function ProjectSettingsPage() {
   const { projectId = "" } = useParams();
@@ -36,12 +38,16 @@ export function ProjectSettingsPage() {
   const update = useUpdateProject(projectId);
   const remove = useDeleteProject(projectId);
   const invite = useInviteMember(projectId);
+  const addRegisteredMember = useAddRegisteredMember(projectId);
   const changeRole = useChangeMemberRole(projectId);
   const removeMember = useRemoveMember(projectId);
   const transferOwnership = useTransferProjectOwnership(projectId);
   const extendDeadline = useExtendProjectDeadline(projectId);
   const [editOpen, setEditOpen] = useState(false);
   const [inviteOpen, setInviteOpen] = useState(false);
+  const [shareOpen, setShareOpen] = useState(false);
+  const [memberQuery, setMemberQuery] = useState("");
+  const [selectedPublicId, setSelectedPublicId] = useState("");
   const [deadlineOpen, setDeadlineOpen] = useState(false);
   const [deadline, setDeadline] = useState("");
   const [deleteOpen, setDeleteOpen] = useState(false);
@@ -49,6 +55,7 @@ export function ProjectSettingsPage() {
   const [inviteRole, setInviteRole] = useState<
     "Admin" | "Maintainer" | "Developer" | "Viewer"
   >("Developer");
+  const memberSearch = useUserSearch(memberQuery);
   const [removing, setRemoving] = useState<{
     userId: string;
     name: string;
@@ -104,6 +111,13 @@ export function ProjectSettingsPage() {
         "error",
       );
     }
+  };
+  const shareWithRegisteredUser = async () => {
+    try {
+      await addRegisteredMember.mutateAsync({ publicId: selectedPublicId, role: inviteRole });
+      setShareOpen(false); setMemberQuery(""); setSelectedPublicId("");
+      show("Registered member added to the project.");
+    } catch (error) { show(error instanceof Error ? error.message : "Unable to add member.", "error"); }
   };
   return (
     <main className="dashboard-content feature-page">
@@ -209,12 +223,7 @@ export function ProjectSettingsPage() {
                 <p>Everyone with access to this project.</p>
               </div>
               {canManage && !isDemo && (
-                <button
-                  className="ui-button primary"
-                  onClick={() => setInviteOpen(true)}
-                >
-                  Invite member
-                </button>
+                <div className="member-actions"><button className="ui-button primary" onClick={() => setShareOpen(true)}>Add registered member</button><button className="ui-button ghost" onClick={() => setInviteOpen(true)}>Invite by email</button></div>
               )}
             </header>
             {members.isLoading ? (
@@ -331,6 +340,15 @@ export function ProjectSettingsPage() {
         onClose={() => setEditOpen(false)}
         onSubmit={save}
       />
+      <Dialog
+        open={shareOpen}
+        onClose={() => setShareOpen(false)}
+        title="Add registered member"
+        description="Only an existing NexaCode account can be granted project access."
+        footer={<><button className="ui-button ghost" onClick={() => setShareOpen(false)}>Cancel</button><button className="ui-button primary" disabled={!selectedPublicId || addRegisteredMember.isPending} onClick={() => void shareWithRegisteredUser()}>{addRegisteredMember.isPending ? "Adding…" : "Grant access"}</button></>}
+      >
+        <div className="feature-form"><label>Search registered users<input value={memberQuery} onChange={(event) => { setMemberQuery(event.target.value); setSelectedPublicId(""); }} placeholder="Name or username" autoFocus /></label>{memberSearch.data?.items.map((user) => <button type="button" key={user.publicId} className={`member-row ${selectedPublicId === user.publicId ? "selected" : ""}`} onClick={() => setSelectedPublicId(user.publicId)}><span className="avatar">{user.displayName.slice(0, 2).toUpperCase()}</span><span><strong>{user.displayName}</strong><small>@{user.userName}</small></span></button>)}{memberQuery.trim().length >= 2 && !memberSearch.isLoading && !memberSearch.data?.items.length && <p className="muted-copy">No registered user found.</p>}<label>Project role<select value={inviteRole} onChange={(event) => setInviteRole(event.target.value as "Admin" | "Maintainer" | "Developer" | "Viewer")}><option>Viewer</option><option>Developer</option><option>Maintainer</option><option>Admin</option></select></label></div>
+      </Dialog>
       <Dialog
         open={deadlineOpen}
         onClose={() => setDeadlineOpen(false)}

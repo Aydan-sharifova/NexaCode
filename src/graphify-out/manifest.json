@@ -1,0 +1,3066 @@
+{
+  "Coding.Api/Coding.Api.csproj": {
+    "mtime": 1787588209.4444761,
+    "seen": 1797187573.00652,
+    "ast_hash": "96a62703a2eaac82f5aa11185b106110",
+    "semantic_hash": "96a62703a2eaac82f5aa11185b106110"
+  },
+  "Coding.Api/Collaboration/ChatNotificationRealtimePublisher.cs": {
+    "mtime": 1784883675.7024028,
+    "seen": 1797187573.0065868,
+    "ast_hash": "0ed34d8c957064558f4cd5283964b149",
+    "semantic_hash": "0ed34d8c957064558f4cd5283964b149"
+  },
+  "Coding.Api/Collaboration/CollaborationContracts.cs": {
+    "mtime": 1787469536.5095615,
+    "seen": 1797187573.0066402,
+    "ast_hash": "71a39d3d407f6c7d6fa041b11a785208",
+    "semantic_hash": "71a39d3d407f6c7d6fa041b11a785208"
+  },
+  "Coding.Api/Collaboration/CollaborationHub.cs": {
+    "mtime": 1787762826.3876226,
+    "seen": 1797187573.00668,
+    "ast_hash": "bf936e8a949a6d6aa383a49c4a5199ac",
+    "semantic_hash": "bf936e8a949a6d6aa383a49c4a5199ac"
+  },
+  "Coding.Api/Collaboration/CollaborationPresenceTracker.cs": {
+    "mtime": 1784780656.1224215,
+    "seen": 1797187573.0067148,
+    "ast_hash": "1ff51ee32af23f3a2400145d289a38e0",
+    "semantic_hash": "1ff51ee32af23f3a2400145d289a38e0"
+  },
+  "Coding.Api/Collaboration/LiveRoomRealtimePublisher.cs": {
+    "mtime": 1787469536.5109515,
+    "seen": 1797187573.0067542,
+    "ast_hash": "c45098108e394bc2ba2c10cca13b03c6",
+    "semantic_hash": "c45098108e394bc2ba2c10cca13b03c6"
+  },
+  "Coding.Api/Collaboration/StaleConnectionCleanupService.cs": {
+    "mtime": 1784780656.529533,
+    "seen": 1797187573.006788,
+    "ast_hash": "bdaaefee749fd57fa6a61552c4977fb4",
+    "semantic_hash": "bdaaefee749fd57fa6a61552c4977fb4"
+  },
+  "Coding.Api/Configuration/ApiServiceCollectionExtensions.cs": {
+    "mtime": 1788177111.1913683,
+    "seen": 1797187573.006818,
+    "ast_hash": "0c099dfac5519620dfead689742cab37",
+    "semantic_hash": "0c099dfac5519620dfead689742cab37"
+  },
+  "Coding.Api/Configuration/EnvironmentFile.cs": {
+    "mtime": 1797105413.3656888,
+    "seen": 1797187573.006847,
+    "ast_hash": "a1ac8b9afff245cdd7516cbd918c8c17",
+    "semantic_hash": "a1ac8b9afff245cdd7516cbd918c8c17"
+  },
+  "Coding.Api/Configuration/SwaggerAuthorizationOperationFilter.cs": {
+    "mtime": 1784885488.4872792,
+    "seen": 1797187573.006874,
+    "ast_hash": "6d5340191b08adb3527ace9df2c1661c",
+    "semantic_hash": "6d5340191b08adb3527ace9df2c1661c"
+  },
+  "Coding.Api/Controllers/AchievementsController.cs": {
+    "mtime": 1787434929.2849984,
+    "seen": 1797187573.006901,
+    "ast_hash": "4932fbdeaa90b25c8e69c348ada380e4",
+    "semantic_hash": "4932fbdeaa90b25c8e69c348ada380e4"
+  },
+  "Coding.Api/Controllers/ActivityController.cs": {
+    "mtime": 1784948085.4754577,
+    "seen": 1797187573.0069299,
+    "ast_hash": "6a321d0bb13c043c41cf36aed7501171",
+    "semantic_hash": "6a321d0bb13c043c41cf36aed7501171"
+  },
+  "Coding.Api/Controllers/AdminController.cs": {
+    "mtime": 1787265550.858405,
+    "seen": 1797187573.006957,
+    "ast_hash": "1c22f18c158ed06ad2c941ee1b1d2cf7",
+    "semantic_hash": "1c22f18c158ed06ad2c941ee1b1d2cf7"
+  },
+  "Coding.Api/Controllers/AiApprovalsController.cs": {
+    "mtime": 1787473836.0273316,
+    "seen": 1797187573.006985,
+    "ast_hash": "69408203900ed6f3b8cc0c65e4b84f12",
+    "semantic_hash": "69408203900ed6f3b8cc0c65e4b84f12"
+  },
+  "Coding.Api/Controllers/AiAssistantController.cs": {
+    "mtime": 1785316366.0958054,
+    "seen": 1797187573.007013,
+    "ast_hash": "347eaaeda269fbee26c9ff014f39053b",
+    "semantic_hash": "347eaaeda269fbee26c9ff014f39053b"
+  },
+  "Coding.Api/Controllers/AiUiGeneratorController.cs": {
+    "mtime": 1787468260.8411326,
+    "seen": 1797187573.00704,
+    "ast_hash": "0858c7a401ee36276d486b3c7047bc37",
+    "semantic_hash": "0858c7a401ee36276d486b3c7047bc37"
+  },
+  "Coding.Api/Controllers/AnalyticsController.cs": {
+    "mtime": 1784914936.8355384,
+    "seen": 1797187573.007068,
+    "ast_hash": "3f19226cb200786cd6772566dae0564f",
+    "semantic_hash": "3f19226cb200786cd6772566dae0564f"
+  },
+  "Coding.Api/Controllers/AuthenticationController.cs": {
+    "mtime": 1787855791.5556676,
+    "seen": 1797187573.0071092,
+    "ast_hash": "cf56995c752f0fdd7099e0a34416c0f3",
+    "semantic_hash": "cf56995c752f0fdd7099e0a34416c0f3"
+  },
+  "Coding.Api/Controllers/AutonomousTestingController.cs": {
+    "mtime": 1787465004.0571167,
+    "seen": 1797187573.007139,
+    "ast_hash": "8be932c4d337e351f3fd2977e9bb2423",
+    "semantic_hash": "8be932c4d337e351f3fd2977e9bb2423"
+  },
+  "Coding.Api/Controllers/BillingController.cs": {
+    "mtime": 1787580236.5409298,
+    "seen": 1797187573.0071669,
+    "ast_hash": "f153e33a149b68d649142289aeea40bb",
+    "semantic_hash": "f153e33a149b68d649142289aeea40bb"
+  },
+  "Coding.Api/Controllers/ChatController.cs": {
+    "mtime": 1787473532.5389798,
+    "seen": 1797187573.007194,
+    "ast_hash": "5f0388c970e243f619a18ec2abb9c153",
+    "semantic_hash": "5f0388c970e243f619a18ec2abb9c153"
+  },
+  "Coding.Api/Controllers/CodeExecutionController.cs": {
+    "mtime": 1788177090.3592606,
+    "seen": 1797187573.007221,
+    "ast_hash": "7950afa017384666f7b76ecdf7d1617d",
+    "semantic_hash": "7950afa017384666f7b76ecdf7d1617d"
+  },
+  "Coding.Api/Controllers/DashboardController.cs": {
+    "mtime": 1784894160.306619,
+    "seen": 1797187573.007248,
+    "ast_hash": "43f7b6f27d20b67657f4599bce31b492",
+    "semantic_hash": "43f7b6f27d20b67657f4599bce31b492"
+  },
+  "Coding.Api/Controllers/DatabaseMetadataController.cs": {
+    "mtime": 1788156757.5890884,
+    "seen": 1797187573.007276,
+    "ast_hash": "bfa918b783f71b2397340c7e2e5471d0",
+    "semantic_hash": "bfa918b783f71b2397340c7e2e5471d0"
+  },
+  "Coding.Api/Controllers/DebuggingTimelineController.cs": {
+    "mtime": 1787462089.019839,
+    "seen": 1797187573.007303,
+    "ast_hash": "2f7ac2d80c2c4ba9c67f27bc63ed34f4",
+    "semantic_hash": "2f7ac2d80c2c4ba9c67f27bc63ed34f4"
+  },
+  "Coding.Api/Controllers/DeploymentsController.cs": {
+    "mtime": 1787554729.4021654,
+    "seen": 1797187573.00733,
+    "ast_hash": "6c6ebd687b63eb00bc44649aee55f095",
+    "semantic_hash": "6c6ebd687b63eb00bc44649aee55f095"
+  },
+  "Coding.Api/Controllers/DevelopmentEmailController.cs": {
+    "mtime": 1786711832.3052385,
+    "seen": 1797187573.007357,
+    "ast_hash": "cda1ab2004bc78480747dd5bb2dcab81",
+    "semantic_hash": "cda1ab2004bc78480747dd5bb2dcab81"
+  },
+  "Coding.Api/Controllers/FileExplorerController.cs": {
+    "mtime": 1787473532.5400403,
+    "seen": 1797187573.007385,
+    "ast_hash": "38bbea14ea8fd6b8b4b589c86ffb92eb",
+    "semantic_hash": "38bbea14ea8fd6b8b4b589c86ffb92eb"
+  },
+  "Coding.Api/Controllers/KanbanController.cs": {
+    "mtime": 1784887042.9067278,
+    "seen": 1797187573.007412,
+    "ast_hash": "3d0478faf77d7deb8c0369ff694b0dc5",
+    "semantic_hash": "3d0478faf77d7deb8c0369ff694b0dc5"
+  },
+  "Coding.Api/Controllers/KnowledgeGraphController.cs": {
+    "mtime": 1787460510.846507,
+    "seen": 1797187573.0074391,
+    "ast_hash": "52627b95c3eeeac4a5dd3dc992896adf",
+    "semantic_hash": "52627b95c3eeeac4a5dd3dc992896adf"
+  },
+  "Coding.Api/Controllers/LiveRoomsController.cs": {
+    "mtime": 1787469536.5118604,
+    "seen": 1797187573.007466,
+    "ast_hash": "1d8d5128bf50d08fc8b72e2de0e84468",
+    "semantic_hash": "1d8d5128bf50d08fc8b72e2de0e84468"
+  },
+  "Coding.Api/Controllers/MarketplaceController.cs": {
+    "mtime": 1787430239.1973832,
+    "seen": 1797187573.007494,
+    "ast_hash": "56abc16ec18b456d61ab11e72f6ddf93",
+    "semantic_hash": "56abc16ec18b456d61ab11e72f6ddf93"
+  },
+  "Coding.Api/Controllers/MentorController.cs": {
+    "mtime": 1787458407.2472095,
+    "seen": 1797187573.007545,
+    "ast_hash": "4332e9eaf3c7bc169798357349c5e423",
+    "semantic_hash": "4332e9eaf3c7bc169798357349c5e423"
+  },
+  "Coding.Api/Controllers/ModerationController.cs": {
+    "mtime": 1787470645.5923514,
+    "seen": 1797187573.0075772,
+    "ast_hash": "29f8f1d0b27a67fd010eeb1236258feb",
+    "semantic_hash": "29f8f1d0b27a67fd010eeb1236258feb"
+  },
+  "Coding.Api/Controllers/NotificationsController.cs": {
+    "mtime": 1784883663.0935051,
+    "seen": 1797187573.007606,
+    "ast_hash": "e2a23b901f5c62975eb8633995bfe1ec",
+    "semantic_hash": "e2a23b901f5c62975eb8633995bfe1ec"
+  },
+  "Coding.Api/Controllers/ProgrammingLanguagesController.cs": {
+    "mtime": 1786976848.4279327,
+    "seen": 1797187573.007645,
+    "ast_hash": "15249c76621f3d2990a4b0f22743ed55",
+    "semantic_hash": "15249c76621f3d2990a4b0f22743ed55"
+  },
+  "Coding.Api/Controllers/ProjectController.cs": {
+    "mtime": 1788851703.0729592,
+    "seen": 1797187573.0076869,
+    "ast_hash": "abf39025706a9c34e38b5ca1f134031b",
+    "semantic_hash": "abf39025706a9c34e38b5ca1f134031b"
+  },
+  "Coding.Api/Controllers/ProjectPlannerController.cs": {
+    "mtime": 1787459261.6579626,
+    "seen": 1797187573.007721,
+    "ast_hash": "b5f7e28fb65f31bcbe44f7dae0b2b912",
+    "semantic_hash": "b5f7e28fb65f31bcbe44f7dae0b2b912"
+  },
+  "Coding.Api/Controllers/PublicProjectsController.cs": {
+    "mtime": 1787618856.6065881,
+    "seen": 1797187573.007753,
+    "ast_hash": "3a585f64edfd2089e1ecee5f78565987",
+    "semantic_hash": "3a585f64edfd2089e1ecee5f78565987"
+  },
+  "Coding.Api/Controllers/PullRequestsController.cs": {
+    "mtime": 1787427767.574567,
+    "seen": 1797187573.007784,
+    "ast_hash": "134fe33adb6caabe817c6e0969932196",
+    "semantic_hash": "134fe33adb6caabe817c6e0969932196"
+  },
+  "Coding.Api/Controllers/RepositoryController.cs": {
+    "mtime": 1787291824.295242,
+    "seen": 1797187573.007814,
+    "ast_hash": "6aaa4a50bf42070a99cf6b83c40dae2a",
+    "semantic_hash": "6aaa4a50bf42070a99cf6b83c40dae2a"
+  },
+  "Coding.Api/Controllers/SavedController.cs": {
+    "mtime": 1787472324.531905,
+    "seen": 1797187573.0078459,
+    "ast_hash": "ae1dbe744c147e095955a9b2f03a1bdf",
+    "semantic_hash": "ae1dbe744c147e095955a9b2f03a1bdf"
+  },
+  "Coding.Api/Controllers/ScreenshotToCodeController.cs": {
+    "mtime": 1787467583.7054899,
+    "seen": 1797187573.0078778,
+    "ast_hash": "593072d8ba11f6aba473e2e3764f26af",
+    "semantic_hash": "593072d8ba11f6aba473e2e3764f26af"
+  },
+  "Coding.Api/Controllers/SearchController.cs": {
+    "mtime": 1787473836.026729,
+    "seen": 1797187573.007908,
+    "ast_hash": "6e9eecbd2ec4c1aabc4069692a197fd4",
+    "semantic_hash": "6e9eecbd2ec4c1aabc4069692a197fd4"
+  },
+  "Coding.Api/Controllers/SocialFeedController.cs": {
+    "mtime": 1787471646.7424815,
+    "seen": 1797187573.007943,
+    "ast_hash": "280ba72d312db1c846c6595fc2e26ffe",
+    "semantic_hash": "280ba72d312db1c846c6595fc2e26ffe"
+  },
+  "Coding.Api/Controllers/UserSettingsController.cs": {
+    "mtime": 1787473532.5382454,
+    "seen": 1797187573.007988,
+    "ast_hash": "3cf6f72b54776778ebe443e0e6f4aa27",
+    "semantic_hash": "3cf6f72b54776778ebe443e0e6f4aa27"
+  },
+  "Coding.Api/Controllers/UsersController.cs": {
+    "mtime": 1787469056.492055,
+    "seen": 1797187573.008023,
+    "ast_hash": "be8f21552833545f6f1d68931290ad0c",
+    "semantic_hash": "be8f21552833545f6f1d68931290ad0c"
+  },
+  "Coding.Api/Infrastructure/CorrelationIdMiddleware.cs": {
+    "mtime": 1787473605.9029658,
+    "seen": 1797187573.00805,
+    "ast_hash": "e596ae6383dc1534bb0d602a7dbf6529",
+    "semantic_hash": "e596ae6383dc1534bb0d602a7dbf6529"
+  },
+  "Coding.Api/Infrastructure/CurrentUser.cs": {
+    "mtime": 1784631180.83912,
+    "seen": 1797187573.008081,
+    "ast_hash": "ebe4e17410b3721d879e45b4005dbd86",
+    "semantic_hash": "ebe4e17410b3721d879e45b4005dbd86"
+  },
+  "Coding.Api/Infrastructure/DemoModeGuardMiddleware.cs": {
+    "mtime": 1785317780.2803414,
+    "seen": 1797187573.008123,
+    "ast_hash": "c444796ea5c9999be2574eeed3be2c76",
+    "semantic_hash": "c444796ea5c9999be2574eeed3be2c76"
+  },
+  "Coding.Api/Infrastructure/GlobalExceptionHandler.cs": {
+    "mtime": 1787584025.6040995,
+    "seen": 1797187573.0081542,
+    "ast_hash": "55d119a26c5b3d38088f3cca750806d7",
+    "semantic_hash": "55d119a26c5b3d38088f3cca750806d7"
+  },
+  "Coding.Api/Program.cs": {
+    "mtime": 1787622076.5856626,
+    "seen": 1797187573.008188,
+    "ast_hash": "c7212c112b0fb25aeb5e61c2bac5ef99",
+    "semantic_hash": "c7212c112b0fb25aeb5e61c2bac5ef99"
+  },
+  "Coding.Api/Properties/launchSettings.json": {
+    "mtime": 1787621802.321618,
+    "seen": 1797187573.008235,
+    "ast_hash": "a2ec1551e64227d9e2cc9cdff8ece22b",
+    "semantic_hash": "a2ec1551e64227d9e2cc9cdff8ece22b"
+  },
+  "Coding.Api/appsettings.Demo.json": {
+    "mtime": 1785317798.245594,
+    "seen": 1797187573.00828,
+    "ast_hash": "8937fce9045d9f667ce6070de38372c1",
+    "semantic_hash": "8937fce9045d9f667ce6070de38372c1",
+    "ast_empty": true
+  },
+  "Coding.Api/appsettings.Development.json": {
+    "mtime": 1787370661.7963214,
+    "seen": 1797187573.008281,
+    "ast_hash": "fe2af9a24efffd098405b492cc39c775",
+    "semantic_hash": "fe2af9a24efffd098405b492cc39c775",
+    "ast_empty": true
+  },
+  "Coding.Api/appsettings.Production.json": {
+    "mtime": 1797105413.3680394,
+    "seen": 1797187573.0082822,
+    "ast_hash": "9928b304b29583b7e2c2034e79a65bcb",
+    "semantic_hash": "9928b304b29583b7e2c2034e79a65bcb",
+    "ast_empty": true
+  },
+  "Coding.Api/appsettings.json": {
+    "mtime": 1796583512.6467974,
+    "seen": 1797187573.008283,
+    "ast_hash": "516e20019cc6198c388ee27b8b9aaa38",
+    "semantic_hash": "516e20019cc6198c388ee27b8b9aaa38",
+    "ast_empty": true
+  },
+  "Coding.Application/Abstractions/ICacheService.cs": {
+    "mtime": 1785085175.6860814,
+    "seen": 1797187573.0082839,
+    "ast_hash": "f4eb93c7e01de0b461b8ef616acbbf41",
+    "semantic_hash": "f4eb93c7e01de0b461b8ef616acbbf41"
+  },
+  "Coding.Application/Abstractions/ICurrentUser.cs": {
+    "mtime": 1784631076.4124858,
+    "seen": 1797187573.008339,
+    "ast_hash": "250339a14f1890610c7be69e4d60ebcf",
+    "semantic_hash": "250339a14f1890610c7be69e4d60ebcf"
+  },
+  "Coding.Application/Behaviors/AchievementEvaluationBehavior.cs": {
+    "mtime": 1787434987.809119,
+    "seen": 1797187573.008377,
+    "ast_hash": "4ba42aaa155fd8a42d72219bc1569d5a",
+    "semantic_hash": "4ba42aaa155fd8a42d72219bc1569d5a"
+  },
+  "Coding.Application/Behaviors/ActivityLoggingBehavior.cs": {
+    "mtime": 1788851703.0741522,
+    "seen": 1797187573.008429,
+    "ast_hash": "6af000907833247179bbde97ae97a79f",
+    "semantic_hash": "6af000907833247179bbde97ae97a79f"
+  },
+  "Coding.Application/Behaviors/CacheInvalidationBehavior.cs": {
+    "mtime": 1785085240.868519,
+    "seen": 1797187573.008478,
+    "ast_hash": "ff868e2db7952382cd2477ff271d9612",
+    "semantic_hash": "ff868e2db7952382cd2477ff271d9612"
+  },
+  "Coding.Application/Behaviors/RequestLoggingBehavior.cs": {
+    "mtime": 1785085175.6866677,
+    "seen": 1797187573.00852,
+    "ast_hash": "56ad5773a8805dba75bcd5af3f90b293",
+    "semantic_hash": "56ad5773a8805dba75bcd5af3f90b293"
+  },
+  "Coding.Application/Behaviors/ValidationBehavior.cs": {
+    "mtime": 1784631076.7440982,
+    "seen": 1797187573.0085719,
+    "ast_hash": "b90cb5d5cc7263ffa58f8d4ab4f48c76",
+    "semantic_hash": "b90cb5d5cc7263ffa58f8d4ab4f48c76"
+  },
+  "Coding.Application/Coding.Application.csproj": {
+    "mtime": 1786976848.4298227,
+    "seen": 1797187573.008611,
+    "ast_hash": "9551f36fb25551b040c589dc047adf31",
+    "semantic_hash": "9551f36fb25551b040c589dc047adf31"
+  },
+  "Coding.Application/DTOS/AIRequest/AIRequestCreateDTO.cs": {
+    "mtime": 1784611930.9193132,
+    "seen": 1797187573.0086558,
+    "ast_hash": "d2f89fd1808c9ec97a83961537a6b18d",
+    "semantic_hash": "d2f89fd1808c9ec97a83961537a6b18d"
+  },
+  "Coding.Application/DTOS/AIRequest/AIRequestGetDTO.cs": {
+    "mtime": 1784611931.5413516,
+    "seen": 1797187573.0086899,
+    "ast_hash": "103e21afd1891e945c31685c53dcbfc2",
+    "semantic_hash": "103e21afd1891e945c31685c53dcbfc2"
+  },
+  "Coding.Application/DTOS/AIRequest/AIRequestUpdateDTO.cs": {
+    "mtime": 1784611931.225148,
+    "seen": 1797187573.0087512,
+    "ast_hash": "87c91a31e3220d1259ed99aa2cb77825",
+    "semantic_hash": "87c91a31e3220d1259ed99aa2cb77825"
+  },
+  "Coding.Application/DTOS/AIResponse/AIResponseCreateDTO.cs": {
+    "mtime": 1784612230.9128904,
+    "seen": 1797187573.0088398,
+    "ast_hash": "6f181a138209a010abdd3d414f1e91fb",
+    "semantic_hash": "6f181a138209a010abdd3d414f1e91fb"
+  },
+  "Coding.Application/DTOS/AIResponse/AIResponseGetDTO.cs": {
+    "mtime": 1784612231.1674447,
+    "seen": 1797187573.0088892,
+    "ast_hash": "a30cd3be495499cfd0eb5cbe221ae2c4",
+    "semantic_hash": "a30cd3be495499cfd0eb5cbe221ae2c4"
+  },
+  "Coding.Application/DTOS/AIResponse/AIResponseUpdateDTO.cs": {
+    "mtime": 1784612231.0418415,
+    "seen": 1797187573.008932,
+    "ast_hash": "5d4facac3130c6815dc41c1b71b67d61",
+    "semantic_hash": "5d4facac3130c6815dc41c1b71b67d61"
+  },
+  "Coding.Application/DTOS/Auth/AssignRoleRequest.cs": {
+    "mtime": 1784617539.0635076,
+    "seen": 1797187573.008974,
+    "ast_hash": "2b8d545285177f0a3b136f539edad860",
+    "semantic_hash": "2b8d545285177f0a3b136f539edad860"
+  },
+  "Coding.Application/DTOS/Auth/AuthResponse.cs": {
+    "mtime": 1786359056.8493323,
+    "seen": 1797187573.009022,
+    "ast_hash": "c9c63eca9af7a0e46d7df27d3c3913af",
+    "semantic_hash": "c9c63eca9af7a0e46d7df27d3c3913af"
+  },
+  "Coding.Application/DTOS/Auth/DemoLoginRequest.cs": {
+    "mtime": 1785317556.374207,
+    "seen": 1797187573.0090618,
+    "ast_hash": "81d4f5ad08c01a714ce047eec8981a93",
+    "semantic_hash": "81d4f5ad08c01a714ce047eec8981a93"
+  },
+  "Coding.Application/DTOS/Auth/EmailRequest.cs": {
+    "mtime": 1784617538.2747393,
+    "seen": 1797187573.009096,
+    "ast_hash": "30d0fbde0f8a6aae896387e2f0136723",
+    "semantic_hash": "30d0fbde0f8a6aae896387e2f0136723"
+  },
+  "Coding.Application/DTOS/Auth/LoginRequest.cs": {
+    "mtime": 1784617537.8772159,
+    "seen": 1797187573.009129,
+    "ast_hash": "a94a14e9ea2e1a7039d0ea55fa8bf4d3",
+    "semantic_hash": "a94a14e9ea2e1a7039d0ea55fa8bf4d3"
+  },
+  "Coding.Application/DTOS/Auth/RefreshTokenRequest.cs": {
+    "mtime": 1784617538.0786915,
+    "seen": 1797187573.009161,
+    "ast_hash": "0da9d1b9a135b55781619c73e471572c",
+    "semantic_hash": "0da9d1b9a135b55781619c73e471572c"
+  },
+  "Coding.Application/DTOS/Auth/RegisterRequest.cs": {
+    "mtime": 1784617537.6810102,
+    "seen": 1797187573.009194,
+    "ast_hash": "aeb20962503fcff0053106e5f5a42a40",
+    "semantic_hash": "aeb20962503fcff0053106e5f5a42a40"
+  },
+  "Coding.Application/DTOS/Auth/ResetPasswordRequest.cs": {
+    "mtime": 1784617538.6684628,
+    "seen": 1797187573.009226,
+    "ast_hash": "bfd440bfe1aadbe64ae4a2713ab0de4e",
+    "semantic_hash": "bfd440bfe1aadbe64ae4a2713ab0de4e"
+  },
+  "Coding.Application/DTOS/Auth/VerifyEmailRequest.cs": {
+    "mtime": 1787336162.6608443,
+    "seen": 1797187573.009255,
+    "ast_hash": "2fe1ea185fddbe6f2893227a93c234b8",
+    "semantic_hash": "2fe1ea185fddbe6f2893227a93c234b8"
+  },
+  "Coding.Application/DTOS/CodeHistory/CodeHistoryCreateDTO.cs": {
+    "mtime": 1784612231.3793008,
+    "seen": 1797187573.0092852,
+    "ast_hash": "6dba9a52718cf9f906357dcf436b52b9",
+    "semantic_hash": "6dba9a52718cf9f906357dcf436b52b9"
+  },
+  "Coding.Application/DTOS/CodeHistory/CodeHistoryGetDTO.cs": {
+    "mtime": 1784612231.6342409,
+    "seen": 1797187573.0093162,
+    "ast_hash": "ccc47eb50333a228ff3601b8fca78e69",
+    "semantic_hash": "ccc47eb50333a228ff3601b8fca78e69"
+  },
+  "Coding.Application/DTOS/CodeHistory/CodeHistoryUpdateDTO.cs": {
+    "mtime": 1784612231.5078,
+    "seen": 1797187573.009346,
+    "ast_hash": "87a85330949b5bb8d2a05506dda25df5",
+    "semantic_hash": "87a85330949b5bb8d2a05506dda25df5"
+  },
+  "Coding.Application/DTOS/FileItem/FileItemCreateDTO.cs": {
+    "mtime": 1784612231.8424046,
+    "seen": 1797187573.0093749,
+    "ast_hash": "b63b888051683a0b8c7015e7211f373b",
+    "semantic_hash": "b63b888051683a0b8c7015e7211f373b"
+  },
+  "Coding.Application/DTOS/FileItem/FileItemGetDTO.cs": {
+    "mtime": 1784612232.094616,
+    "seen": 1797187573.0094059,
+    "ast_hash": "86cbad73ace47aa2c55606e2ad6f6488",
+    "semantic_hash": "86cbad73ace47aa2c55606e2ad6f6488"
+  },
+  "Coding.Application/DTOS/FileItem/FileItemUpdateDTO.cs": {
+    "mtime": 1784612231.9682345,
+    "seen": 1797187573.009435,
+    "ast_hash": "d0802081be9dbdc97bb10637d16abadc",
+    "semantic_hash": "d0802081be9dbdc97bb10637d16abadc"
+  },
+  "Coding.Application/DTOS/Folder/FolderCreateDTO.cs": {
+    "mtime": 1784612232.3027189,
+    "seen": 1797187573.009467,
+    "ast_hash": "defe09f7f8b248e3625a60acefba6713",
+    "semantic_hash": "defe09f7f8b248e3625a60acefba6713"
+  },
+  "Coding.Application/DTOS/Folder/FolderGetDTO.cs": {
+    "mtime": 1784612232.5556808,
+    "seen": 1797187573.009512,
+    "ast_hash": "c7e07b0d4a6e271b5a75936bfcbd6197",
+    "semantic_hash": "c7e07b0d4a6e271b5a75936bfcbd6197"
+  },
+  "Coding.Application/DTOS/Folder/FolderUpdateDTO.cs": {
+    "mtime": 1784612232.4281673,
+    "seen": 1797187573.009548,
+    "ast_hash": "7a3dfd718cdf69f384762f1b8b1b0446",
+    "semantic_hash": "7a3dfd718cdf69f384762f1b8b1b0446"
+  },
+  "Coding.Application/DTOS/GitCommit/GitCommitCreateDTO.cs": {
+    "mtime": 1784612232.764077,
+    "seen": 1797187573.009579,
+    "ast_hash": "912105fe72c4b91e1cf1ce1ebc147b99",
+    "semantic_hash": "912105fe72c4b91e1cf1ce1ebc147b99"
+  },
+  "Coding.Application/DTOS/GitCommit/GitCommitGetDTO.cs": {
+    "mtime": 1784612233.013145,
+    "seen": 1797187573.00961,
+    "ast_hash": "69de617e290202703de53ddf493781ee",
+    "semantic_hash": "69de617e290202703de53ddf493781ee"
+  },
+  "Coding.Application/DTOS/GitCommit/GitCommitUpdateDTO.cs": {
+    "mtime": 1784612232.8889399,
+    "seen": 1797187573.00964,
+    "ast_hash": "9d036f3c0b30583566ad3d23c17ec66a",
+    "semantic_hash": "9d036f3c0b30583566ad3d23c17ec66a"
+  },
+  "Coding.Application/DTOS/Invitation/InvitationCreateDTO.cs": {
+    "mtime": 1784612233.2211273,
+    "seen": 1797187573.009668,
+    "ast_hash": "f3651f2c57fd8335c2ce8395870e75ac",
+    "semantic_hash": "f3651f2c57fd8335c2ce8395870e75ac"
+  },
+  "Coding.Application/DTOS/Invitation/InvitationGetDTO.cs": {
+    "mtime": 1784612233.4721725,
+    "seen": 1797187573.0096982,
+    "ast_hash": "9a2516dc54daf90116dcb691c76e66d7",
+    "semantic_hash": "9a2516dc54daf90116dcb691c76e66d7"
+  },
+  "Coding.Application/DTOS/Invitation/InvitationUpdateDTO.cs": {
+    "mtime": 1784612233.3473525,
+    "seen": 1797187573.009728,
+    "ast_hash": "89367b0be9956d3cfd6af5586a88d005",
+    "semantic_hash": "89367b0be9956d3cfd6af5586a88d005"
+  },
+  "Coding.Application/DTOS/Message/MessageCreateDTO.cs": {
+    "mtime": 1784612233.6811042,
+    "seen": 1797187573.0097558,
+    "ast_hash": "ae00e6c535184a4fc672ea87b44d9da2",
+    "semantic_hash": "ae00e6c535184a4fc672ea87b44d9da2"
+  },
+  "Coding.Application/DTOS/Message/MessageGetDTO.cs": {
+    "mtime": 1784612233.9305363,
+    "seen": 1797187573.0098,
+    "ast_hash": "6c30bcddd910e136877752729fe1e201",
+    "semantic_hash": "6c30bcddd910e136877752729fe1e201"
+  },
+  "Coding.Application/DTOS/Message/MessageUpdateDTO.cs": {
+    "mtime": 1784612233.8062444,
+    "seen": 1797187573.009848,
+    "ast_hash": "55bb7fda82e4021f2b403f920853fc79",
+    "semantic_hash": "55bb7fda82e4021f2b403f920853fc79"
+  },
+  "Coding.Application/DTOS/Notification/NotificationCreateDTO.cs": {
+    "mtime": 1784612234.1378567,
+    "seen": 1797187573.009898,
+    "ast_hash": "e44cb8281373f9fa8fb368cf861d1bf0",
+    "semantic_hash": "e44cb8281373f9fa8fb368cf861d1bf0"
+  },
+  "Coding.Application/DTOS/Notification/NotificationGetDTO.cs": {
+    "mtime": 1784612234.388574,
+    "seen": 1797187573.009938,
+    "ast_hash": "88164ba24145da24f42d62e80db4b67c",
+    "semantic_hash": "88164ba24145da24f42d62e80db4b67c"
+  },
+  "Coding.Application/DTOS/Notification/NotificationUpdateDTO.cs": {
+    "mtime": 1784612234.2632146,
+    "seen": 1797187573.00999,
+    "ast_hash": "f5c009c460b48997bad6ecd9f268188c",
+    "semantic_hash": "f5c009c460b48997bad6ecd9f268188c"
+  },
+  "Coding.Application/DTOS/Project/ProjectCreateDTO.cs": {
+    "mtime": 1784612234.5963087,
+    "seen": 1797187573.010026,
+    "ast_hash": "dabbc5c68dcf3e7b2ac426275a51236f",
+    "semantic_hash": "dabbc5c68dcf3e7b2ac426275a51236f"
+  },
+  "Coding.Application/DTOS/Project/ProjectGetDTO.cs": {
+    "mtime": 1784612234.8460205,
+    "seen": 1797187573.0100648,
+    "ast_hash": "b2ebfaf84ec3236b6a7925c612d31d9b",
+    "semantic_hash": "b2ebfaf84ec3236b6a7925c612d31d9b"
+  },
+  "Coding.Application/DTOS/Project/ProjectUpdateDTO.cs": {
+    "mtime": 1784612234.7210364,
+    "seen": 1797187573.010098,
+    "ast_hash": "e2b6bdf4d8146eef4a8016a1928d0d6b",
+    "semantic_hash": "e2b6bdf4d8146eef4a8016a1928d0d6b"
+  },
+  "Coding.Application/DTOS/ProjectMember/ProjectMemberCreateDTO.cs": {
+    "mtime": 1784612235.0516334,
+    "seen": 1797187573.010138,
+    "ast_hash": "b96a6a8b656e5b4862bcf75524b9ed7e",
+    "semantic_hash": "b96a6a8b656e5b4862bcf75524b9ed7e"
+  },
+  "Coding.Application/DTOS/ProjectMember/ProjectMemberGetDTO.cs": {
+    "mtime": 1784612235.29957,
+    "seen": 1797187573.010175,
+    "ast_hash": "caf8bd3ec749f2f29c01fa731c3732c3",
+    "semantic_hash": "caf8bd3ec749f2f29c01fa731c3732c3"
+  },
+  "Coding.Application/DTOS/ProjectMember/ProjectMemberUpdateDTO.cs": {
+    "mtime": 1784612235.1746795,
+    "seen": 1797187573.010216,
+    "ast_hash": "b67d0e2eeb6605c58f895d6f66cf22f1",
+    "semantic_hash": "b67d0e2eeb6605c58f895d6f66cf22f1"
+  },
+  "Coding.Application/DTOS/RefreshToken/RefreshTokenCreateDTO.cs": {
+    "mtime": 1784612235.5089028,
+    "seen": 1797187573.010255,
+    "ast_hash": "73427dc5350d8409d899d71f7444bcf6",
+    "semantic_hash": "73427dc5350d8409d899d71f7444bcf6"
+  },
+  "Coding.Application/DTOS/RefreshToken/RefreshTokenGetDTO.cs": {
+    "mtime": 1784612235.7566328,
+    "seen": 1797187573.0102952,
+    "ast_hash": "1f596cf2426aa8305e9dbd1ee31a6de9",
+    "semantic_hash": "1f596cf2426aa8305e9dbd1ee31a6de9"
+  },
+  "Coding.Application/DTOS/RefreshToken/RefreshTokenUpdateDTO.cs": {
+    "mtime": 1784612235.633058,
+    "seen": 1797187573.010335,
+    "ast_hash": "fd9c275b8d329f8241f7401d20204bb5",
+    "semantic_hash": "fd9c275b8d329f8241f7401d20204bb5"
+  },
+  "Coding.Application/DTOS/Responses/ApiResponse.cs": {
+    "mtime": 1784612285.524129,
+    "seen": 1797187573.010373,
+    "ast_hash": "b94034468eee58cbdb82d080f5e5cddb",
+    "semantic_hash": "b94034468eee58cbdb82d080f5e5cddb"
+  },
+  "Coding.Application/DTOS/Role/RoleCreateDTO.cs": {
+    "mtime": 1784612235.9656644,
+    "seen": 1797187573.0104141,
+    "ast_hash": "640b41a5c215c50f41bc921e05210e9f",
+    "semantic_hash": "640b41a5c215c50f41bc921e05210e9f"
+  },
+  "Coding.Application/DTOS/Role/RoleGetDTO.cs": {
+    "mtime": 1784612236.2154634,
+    "seen": 1797187573.010454,
+    "ast_hash": "cfdbf05d783e796d7a0efb619ccf0b49",
+    "semantic_hash": "cfdbf05d783e796d7a0efb619ccf0b49"
+  },
+  "Coding.Application/DTOS/Role/RoleUpdateDTO.cs": {
+    "mtime": 1784612236.089801,
+    "seen": 1797187573.010489,
+    "ast_hash": "5dbab790975413e944edf32be2611135",
+    "semantic_hash": "5dbab790975413e944edf32be2611135"
+  },
+  "Coding.Application/DTOS/User/UserCreateDTO.cs": {
+    "mtime": 1784612369.0315726,
+    "seen": 1797187573.01052,
+    "ast_hash": "d367efcd423c662b2d8523516a788748",
+    "semantic_hash": "d367efcd423c662b2d8523516a788748"
+  },
+  "Coding.Application/DTOS/User/UserGetDTO.cs": {
+    "mtime": 1784612236.591158,
+    "seen": 1797187573.0105479,
+    "ast_hash": "c4314bb1f100f981c90c4a3431fa062a",
+    "semantic_hash": "c4314bb1f100f981c90c4a3431fa062a"
+  },
+  "Coding.Application/DTOS/User/UserUpdateDTO.cs": {
+    "mtime": 1784612369.1565382,
+    "seen": 1797187573.0105758,
+    "ast_hash": "9435061083742b9e7415f0edc65aa009",
+    "semantic_hash": "9435061083742b9e7415f0edc65aa009"
+  },
+  "Coding.Application/DTOS/UserRole/UserRoleCreateDTO.cs": {
+    "mtime": 1784612236.7989922,
+    "seen": 1797187573.010605,
+    "ast_hash": "c1b58172a661817dafd1a812808f2282",
+    "semantic_hash": "c1b58172a661817dafd1a812808f2282"
+  },
+  "Coding.Application/DTOS/UserRole/UserRoleGetDTO.cs": {
+    "mtime": 1784612237.0519714,
+    "seen": 1797187573.010634,
+    "ast_hash": "89edad66d3c326d17b96fddd53c724b7",
+    "semantic_hash": "89edad66d3c326d17b96fddd53c724b7"
+  },
+  "Coding.Application/DTOS/UserRole/UserRoleUpdateDTO.cs": {
+    "mtime": 1784612236.9251435,
+    "seen": 1797187573.010664,
+    "ast_hash": "18c018363e44268e92787e393321a8c5",
+    "semantic_hash": "18c018363e44268e92787e393321a8c5"
+  },
+  "Coding.Application/DTOS/Workspace/WorkspaceCreateDTO.cs": {
+    "mtime": 1784612237.2582698,
+    "seen": 1797187573.0106938,
+    "ast_hash": "23ed1dc7a4457fe1d4258a883e68ebf8",
+    "semantic_hash": "23ed1dc7a4457fe1d4258a883e68ebf8"
+  },
+  "Coding.Application/DTOS/Workspace/WorkspaceGetDTO.cs": {
+    "mtime": 1784612237.505952,
+    "seen": 1797187573.010729,
+    "ast_hash": "1d392e15f7ebd965eca1cc337f28367d",
+    "semantic_hash": "1d392e15f7ebd965eca1cc337f28367d"
+  },
+  "Coding.Application/DTOS/Workspace/WorkspaceUpdateDTO.cs": {
+    "mtime": 1784612237.382589,
+    "seen": 1797187573.010777,
+    "ast_hash": "782f0c71db1a258b50017dce298d01d8",
+    "semantic_hash": "782f0c71db1a258b50017dce298d01d8"
+  },
+  "Coding.Application/DTOS/WorkspaceMember/WorkspaceMemberCreateDTO.cs": {
+    "mtime": 1784612237.714192,
+    "seen": 1797187573.0108202,
+    "ast_hash": "18004cec022eb91e612cd87e00a3eeae",
+    "semantic_hash": "18004cec022eb91e612cd87e00a3eeae"
+  },
+  "Coding.Application/DTOS/WorkspaceMember/WorkspaceMemberGetDTO.cs": {
+    "mtime": 1784612237.9638886,
+    "seen": 1797187573.010866,
+    "ast_hash": "cd36c9d5c24de64d9de6cc8042f43471",
+    "semantic_hash": "cd36c9d5c24de64d9de6cc8042f43471"
+  },
+  "Coding.Application/DTOS/WorkspaceMember/WorkspaceMemberUpdateDTO.cs": {
+    "mtime": 1784612237.8390803,
+    "seen": 1797187573.010904,
+    "ast_hash": "0e708ddc8f44d7368a6eb2cac8fa7bbe",
+    "semantic_hash": "0e708ddc8f44d7368a6eb2cac8fa7bbe"
+  },
+  "Coding.Application/Exceptions/ConflictException.cs": {
+    "mtime": 1784618575.9860017,
+    "seen": 1797187573.010937,
+    "ast_hash": "e53c3718c4c3ca2db051f5c49c72ab48",
+    "semantic_hash": "e53c3718c4c3ca2db051f5c49c72ab48"
+  },
+  "Coding.Application/Exceptions/EmailDeliveryException.cs": {
+    "mtime": 1786361187.407637,
+    "seen": 1797187573.010968,
+    "ast_hash": "53f916bb1f29ad2607e6343c173bc399",
+    "semantic_hash": "53f916bb1f29ad2607e6343c173bc399"
+  },
+  "Coding.Application/Exceptions/ForbiddenException.cs": {
+    "mtime": 1784631076.0683045,
+    "seen": 1797187573.010999,
+    "ast_hash": "65c75333040461689a83512e9cf05e3c",
+    "semantic_hash": "65c75333040461689a83512e9cf05e3c"
+  },
+  "Coding.Application/Exceptions/NotFoundException.cs": {
+    "mtime": 1784618577.534435,
+    "seen": 1797187573.01106,
+    "ast_hash": "df25c946fa139b4dc7e587d9497a449b",
+    "semantic_hash": "df25c946fa139b4dc7e587d9497a449b"
+  },
+  "Coding.Application/Exceptions/ServiceUnavailableException.cs": {
+    "mtime": 1785058195.3988485,
+    "seen": 1797187573.011092,
+    "ast_hash": "895f18c448165d522859a57850e973f1",
+    "semantic_hash": "895f18c448165d522859a57850e973f1"
+  },
+  "Coding.Application/Exceptions/UnauthorizedException.cs": {
+    "mtime": 1784618576.6468081,
+    "seen": 1797187573.011122,
+    "ast_hash": "fd242c244284a44ae654accadd303cd1",
+    "semantic_hash": "fd242c244284a44ae654accadd303cd1"
+  },
+  "Coding.Application/Features/Achievements/AchievementContracts.cs": {
+    "mtime": 1787434802.9396672,
+    "seen": 1797187573.011148,
+    "ast_hash": "7870fd6eb0ca03e80b507207a30f6195",
+    "semantic_hash": "7870fd6eb0ca03e80b507207a30f6195"
+  },
+  "Coding.Application/Features/Activities/ActivityContracts.cs": {
+    "mtime": 1784886944.6995456,
+    "seen": 1797187573.0111842,
+    "ast_hash": "01e20fc1527b8141e7688a5d9191ac79",
+    "semantic_hash": "01e20fc1527b8141e7688a5d9191ac79"
+  },
+  "Coding.Application/Features/Administration/AdminContracts.cs": {
+    "mtime": 1787265550.8565264,
+    "seen": 1797187573.0112362,
+    "ast_hash": "0f267b7782d0a8aac0d6db3e131cefe6",
+    "semantic_hash": "0f267b7782d0a8aac0d6db3e131cefe6"
+  },
+  "Coding.Application/Features/AiAgent/AiAgentContracts.cs": {
+    "mtime": 1786361196.2931046,
+    "seen": 1797187573.0112698,
+    "ast_hash": "af8e8a7c49c2ad0b54755b4795f4a034",
+    "semantic_hash": "af8e8a7c49c2ad0b54755b4795f4a034"
+  },
+  "Coding.Application/Features/AiAssistant/AiContracts.cs": {
+    "mtime": 1785316993.822549,
+    "seen": 1797187573.0112991,
+    "ast_hash": "3418c1bff7f56ad841af57a2e15fd9ce",
+    "semantic_hash": "3418c1bff7f56ad841af57a2e15fd9ce"
+  },
+  "Coding.Application/Features/AiUiGenerator/AiUiGeneratorContracts.cs": {
+    "mtime": 1787468164.8046768,
+    "seen": 1797187573.0113301,
+    "ast_hash": "ab4d9a501a7a42872c4d5f8cafe0ed74",
+    "semantic_hash": "ab4d9a501a7a42872c4d5f8cafe0ed74"
+  },
+  "Coding.Application/Features/Analytics/AnalyticsContracts.cs": {
+    "mtime": 1787473034.3805943,
+    "seen": 1797187573.011374,
+    "ast_hash": "7632bd00fd7923a23f6e6003b5b1dcd6",
+    "semantic_hash": "7632bd00fd7923a23f6e6003b5b1dcd6"
+  },
+  "Coding.Application/Features/Authentication/AuthenticationContracts.cs": {
+    "mtime": 1787855126.5071614,
+    "seen": 1797187573.0114071,
+    "ast_hash": "1e2f303898e2aa0f0d235a8f334c7730",
+    "semantic_hash": "1e2f303898e2aa0f0d235a8f334c7730"
+  },
+  "Coding.Application/Features/AutonomousTesting/AutonomousTestingContracts.cs": {
+    "mtime": 1787464851.637275,
+    "seen": 1797187573.0114539,
+    "ast_hash": "1fae08c78a71dbe1bea4f7e6d1bd48bf",
+    "semantic_hash": "1fae08c78a71dbe1bea4f7e6d1bd48bf"
+  },
+  "Coding.Application/Features/Chat/ChatContracts.cs": {
+    "mtime": 1787143270.4349527,
+    "seen": 1797187573.011508,
+    "ast_hash": "f8bbbc6eb23bc2febc0e9567ecf540f1",
+    "semantic_hash": "f8bbbc6eb23bc2febc0e9567ecf540f1"
+  },
+  "Coding.Application/Features/Collaboration/CollaborationAccessPolicy.cs": {
+    "mtime": 1787762826.386869,
+    "seen": 1797187573.011554,
+    "ast_hash": "7d3ce2ba385591d7726c73ae374aca93",
+    "semantic_hash": "7d3ce2ba385591d7726c73ae374aca93"
+  },
+  "Coding.Application/Features/Collaboration/CollaborativeDocumentContracts.cs": {
+    "mtime": 1785641564.9170816,
+    "seen": 1797187573.011605,
+    "ast_hash": "bf7cd529a6644b049e9c9a75cd5b296c",
+    "semantic_hash": "bf7cd529a6644b049e9c9a75cd5b296c"
+  },
+  "Coding.Application/Features/Dashboard/DashboardContracts.cs": {
+    "mtime": 1784894159.7759624,
+    "seen": 1797187573.01165,
+    "ast_hash": "155a5c51445027dbc8de77aaec0fdd53",
+    "semantic_hash": "155a5c51445027dbc8de77aaec0fdd53"
+  },
+  "Coding.Application/Features/DatabaseMetadata/DatabaseMetadataContracts.cs": {
+    "mtime": 1788156757.5883927,
+    "seen": 1797187573.0117052,
+    "ast_hash": "bbcfc74c616ecc8ae3dd0ff73f7c0b1c",
+    "semantic_hash": "bbcfc74c616ecc8ae3dd0ff73f7c0b1c"
+  },
+  "Coding.Application/Features/Debugging/DebuggingContracts.cs": {
+    "mtime": 1787461823.590811,
+    "seen": 1797187573.011751,
+    "ast_hash": "cd0051fce40fde27b5bd5a266b1f0a4f",
+    "semantic_hash": "cd0051fce40fde27b5bd5a266b1f0a4f"
+  },
+  "Coding.Application/Features/Demo/DemoContracts.cs": {
+    "mtime": 1785317556.3719685,
+    "seen": 1797187573.011798,
+    "ast_hash": "3b36464d1c1c4c6275d60f9f12436b54",
+    "semantic_hash": "3b36464d1c1c4c6275d60f9f12436b54"
+  },
+  "Coding.Application/Features/Deployments/DeploymentContracts.cs": {
+    "mtime": 1787554729.3940651,
+    "seen": 1797187573.0118558,
+    "ast_hash": "56e12d1cc17975ce32a6c0b5969198e7",
+    "semantic_hash": "56e12d1cc17975ce32a6c0b5969198e7"
+  },
+  "Coding.Application/Features/FileExplorer/FileExplorerContracts.cs": {
+    "mtime": 1787474618.6305475,
+    "seen": 1797187573.0118961,
+    "ast_hash": "9f33d58bc4e9beab659f13cc058960e7",
+    "semantic_hash": "9f33d58bc4e9beab659f13cc058960e7"
+  },
+  "Coding.Application/Features/Kanban/KanbanContracts.cs": {
+    "mtime": 1787139984.125481,
+    "seen": 1797187573.011949,
+    "ast_hash": "4595f11a1060daa26b62a0e0614b931f",
+    "semantic_hash": "4595f11a1060daa26b62a0e0614b931f"
+  },
+  "Coding.Application/Features/KnowledgeGraph/KnowledgeGraphContracts.cs": {
+    "mtime": 1787460491.7589564,
+    "seen": 1797187573.01198,
+    "ast_hash": "819df819befade4ebccd881fbec9defd",
+    "semantic_hash": "819df819befade4ebccd881fbec9defd"
+  },
+  "Coding.Application/Features/LiveRooms/LiveRoomContracts.cs": {
+    "mtime": 1787469501.914935,
+    "seen": 1797187573.0120242,
+    "ast_hash": "6fb98ecc705960d90e4021476749be86",
+    "semantic_hash": "6fb98ecc705960d90e4021476749be86"
+  },
+  "Coding.Application/Features/Marketplace/MarketplaceContracts.cs": {
+    "mtime": 1787430022.7554402,
+    "seen": 1797187573.012068,
+    "ast_hash": "dec7b2e2220c4a61a58392f222cb8d77",
+    "semantic_hash": "dec7b2e2220c4a61a58392f222cb8d77"
+  },
+  "Coding.Application/Features/Mentor/MentorContracts.cs": {
+    "mtime": 1787458365.2925892,
+    "seen": 1797187573.0121112,
+    "ast_hash": "6de3cec3aa1ea0ffc900cf9b3ef2453b",
+    "semantic_hash": "6de3cec3aa1ea0ffc900cf9b3ef2453b"
+  },
+  "Coding.Application/Features/Moderation/ModerationContracts.cs": {
+    "mtime": 1787470072.3503022,
+    "seen": 1797187573.012154,
+    "ast_hash": "9a6d206aa6724f16c170b2e06cc1b6c4",
+    "semantic_hash": "9a6d206aa6724f16c170b2e06cc1b6c4"
+  },
+  "Coding.Application/Features/Notifications/NotificationContracts.cs": {
+    "mtime": 1787472625.9762514,
+    "seen": 1797187573.012195,
+    "ast_hash": "e71b64a64ec5f3382e02565d2fb0a40b",
+    "semantic_hash": "e71b64a64ec5f3382e02565d2fb0a40b"
+  },
+  "Coding.Application/Features/Notifications/NotificationDeduplication.cs": {
+    "mtime": 1787472625.9764986,
+    "seen": 1797187573.012237,
+    "ast_hash": "f0c64f41017b4149f19abc2049578a14",
+    "semantic_hash": "f0c64f41017b4149f19abc2049578a14"
+  },
+  "Coding.Application/Features/ProjectPlanner/ProjectPlannerContracts.cs": {
+    "mtime": 1787459582.6359112,
+    "seen": 1797187573.012276,
+    "ast_hash": "f0f8aa9bb9a7e6512635537055f27465",
+    "semantic_hash": "f0f8aa9bb9a7e6512635537055f27465"
+  },
+  "Coding.Application/Features/Projects/ProjectContracts.cs": {
+    "mtime": 1788852227.8473778,
+    "seen": 1797187573.0123131,
+    "ast_hash": "6dfd02db296f31e1634340a9af298038",
+    "semantic_hash": "6dfd02db296f31e1634340a9af298038"
+  },
+  "Coding.Application/Features/PullRequests/PullRequestContracts.cs": {
+    "mtime": 1787428204.2112021,
+    "seen": 1797187573.012351,
+    "ast_hash": "c85b6401fd369b08a73363e0ddfe73a3",
+    "semantic_hash": "c85b6401fd369b08a73363e0ddfe73a3"
+  },
+  "Coding.Application/Features/Repositories/RepositoryContracts.cs": {
+    "mtime": 1787429457.139519,
+    "seen": 1797187573.012388,
+    "ast_hash": "319255783bde19230c544531206a1ec7",
+    "semantic_hash": "319255783bde19230c544531206a1ec7"
+  },
+  "Coding.Application/Features/Runtime/RuntimeContracts.cs": {
+    "mtime": 1787466862.783588,
+    "seen": 1797187573.012417,
+    "ast_hash": "4f1b5573e8d55c2b10ad2d847f832951",
+    "semantic_hash": "4f1b5573e8d55c2b10ad2d847f832951"
+  },
+  "Coding.Application/Features/Saved/SavedContracts.cs": {
+    "mtime": 1787472324.530816,
+    "seen": 1797187573.012446,
+    "ast_hash": "45f70d07ac9af47b45754c4e57c00a82",
+    "semantic_hash": "45f70d07ac9af47b45754c4e57c00a82"
+  },
+  "Coding.Application/Features/ScreenshotToCode/ScreenshotToCodeContracts.cs": {
+    "mtime": 1787467400.4028325,
+    "seen": 1797187573.0124748,
+    "ast_hash": "1b15cd4bce08c696300fd09cad9fa456",
+    "semantic_hash": "1b15cd4bce08c696300fd09cad9fa456"
+  },
+  "Coding.Application/Features/Search/SearchContracts.cs": {
+    "mtime": 1786359068.2092185,
+    "seen": 1797187573.012505,
+    "ast_hash": "9712558a09d362579830917e2670e425",
+    "semantic_hash": "9712558a09d362579830917e2670e425"
+  },
+  "Coding.Application/Features/SocialFeed/SocialFeedContracts.cs": {
+    "mtime": 1787471646.7416668,
+    "seen": 1797187573.012534,
+    "ast_hash": "7190016008ff81c28ec9729643cbe0e8",
+    "semantic_hash": "7190016008ff81c28ec9729643cbe0e8"
+  },
+  "Coding.Application/Features/UserSettings/UserSettingsContracts.cs": {
+    "mtime": 1786536243.3511825,
+    "seen": 1797187573.012563,
+    "ast_hash": "cf9f68e95e4e9ac5b72b17c3628b79ad",
+    "semantic_hash": "cf9f68e95e4e9ac5b72b17c3628b79ad"
+  },
+  "Coding.Application/Features/Users/SocialAccessContracts.cs": {
+    "mtime": 1787425439.8527772,
+    "seen": 1797187573.0125911,
+    "ast_hash": "f1699f86cd507d89bd0d5554dc96b042",
+    "semantic_hash": "f1699f86cd507d89bd0d5554dc96b042"
+  },
+  "Coding.Application/Features/Users/UserDiscoveryContracts.cs": {
+    "mtime": 1787618856.6052017,
+    "seen": 1797187573.0126212,
+    "ast_hash": "73337a297b7ac3ff7305ccca9f8f1091",
+    "semantic_hash": "73337a297b7ac3ff7305ccca9f8f1091"
+  },
+  "Coding.Application/Security/ImageUploadPolicy.cs": {
+    "mtime": 1787473363.7196996,
+    "seen": 1797187573.012649,
+    "ast_hash": "6a168dac6b0390cea43fd92e6e5e0150",
+    "semantic_hash": "6a168dac6b0390cea43fd92e6e5e0150"
+  },
+  "Coding.Application/Security/RequestOriginPolicy.cs": {
+    "mtime": 1787473363.7194273,
+    "seen": 1797187573.012678,
+    "ast_hash": "12170544fe14fe369d6a9931624d6844",
+    "semantic_hash": "12170544fe14fe369d6a9931624d6844"
+  },
+  "Coding.Application/Services/Interfaces/IAuthenticationService.cs": {
+    "mtime": 1785317556.3752878,
+    "seen": 1797187573.012715,
+    "ast_hash": "3500de3f5e221d11dff0d189d87034b4",
+    "semantic_hash": "3500de3f5e221d11dff0d189d87034b4"
+  },
+  "Coding.Application/Services/Interfaces/IEmailSender.cs": {
+    "mtime": 1786529020.043411,
+    "seen": 1797187573.012751,
+    "ast_hash": "d26c5d117a6cdc40c245a507f8801891",
+    "semantic_hash": "d26c5d117a6cdc40c245a507f8801891"
+  },
+  "Coding.Application/Services/Interfaces/IRoleService.cs": {
+    "mtime": 1784617539.4512308,
+    "seen": 1797187573.01278,
+    "ast_hash": "98c360923550646a0f14368bf66b4c9f",
+    "semantic_hash": "98c360923550646a0f14368bf66b4c9f"
+  },
+  "Coding.Domain/Coding.Domain.csproj": {
+    "mtime": 1786361209.1431024,
+    "seen": 1797187573.0128078,
+    "ast_hash": "c13a79da26b85c4b6dce48f27a1f984e",
+    "semantic_hash": "c13a79da26b85c4b6dce48f27a1f984e"
+  },
+  "Coding.Domain/Enums/AIRequestType.cs": {
+    "mtime": 1783932118.9584184,
+    "seen": 1797187573.012833,
+    "ast_hash": "9159d344ea12027eaa28ccca406f062f",
+    "semantic_hash": "9159d344ea12027eaa28ccca406f062f"
+  },
+  "Coding.Domain/Enums/AccountTokenType.cs": {
+    "mtime": 1784617536.9593306,
+    "seen": 1797187573.0128589,
+    "ast_hash": "28f47a76380eee20feaaa3f1ace8286d",
+    "semantic_hash": "28f47a76380eee20feaaa3f1ace8286d"
+  },
+  "Coding.Domain/Enums/AiAgentMode.cs": {
+    "mtime": 1785518739.603425,
+    "seen": 1797187573.012885,
+    "ast_hash": "9ad3f458544b360b17665497c192ab24",
+    "semantic_hash": "9ad3f458544b360b17665497c192ab24"
+  },
+  "Coding.Domain/Enums/AiAgentStatus.cs": {
+    "mtime": 1785518943.5870035,
+    "seen": 1797187573.012911,
+    "ast_hash": "ea6b8808a46d9870118aee0c06dbb1e7",
+    "semantic_hash": "ea6b8808a46d9870118aee0c06dbb1e7"
+  },
+  "Coding.Domain/Enums/AiAgentStepType.cs": {
+    "mtime": 1785518953.570585,
+    "seen": 1797187573.012937,
+    "ast_hash": "907cd03ec3e2be1acee59dd737ac7c79",
+    "semantic_hash": "907cd03ec3e2be1acee59dd737ac7c79"
+  },
+  "Coding.Domain/Enums/AiApprovalStatus.cs": {
+    "mtime": 1785518950.889857,
+    "seen": 1797187573.012963,
+    "ast_hash": "b6b4ada5f41f0f5fbfbfb718aff3cdd6",
+    "semantic_hash": "b6b4ada5f41f0f5fbfbfb718aff3cdd6"
+  },
+  "Coding.Domain/Enums/AiAssistantAction.cs": {
+    "mtime": 1785043549.996982,
+    "seen": 1797187573.0129879,
+    "ast_hash": "f753eaff7941ee988f9222fc7057f700",
+    "semantic_hash": "f753eaff7941ee988f9222fc7057f700"
+  },
+  "Coding.Domain/Enums/AiMessageRole.cs": {
+    "mtime": 1784893251.4407043,
+    "seen": 1797187573.013014,
+    "ast_hash": "0709071e110f94e01c261e5792afe5d9",
+    "semantic_hash": "0709071e110f94e01c261e5792afe5d9"
+  },
+  "Coding.Domain/Enums/AiReviewSeverity.cs": {
+    "mtime": 1785518957.111914,
+    "seen": 1797187573.01304,
+    "ast_hash": "f6cbe56f48cf54d558be2bf5d9bd1d6c",
+    "semantic_hash": "f6cbe56f48cf54d558be2bf5d9bd1d6c"
+  },
+  "Coding.Domain/Enums/AiToolRiskLevel.cs": {
+    "mtime": 1785518947.7938416,
+    "seen": 1797187573.0130649,
+    "ast_hash": "1204ac63a84f7160aaef28649aa49dff",
+    "semantic_hash": "1204ac63a84f7160aaef28649aa49dff"
+  },
+  "Coding.Domain/Enums/AutonomousTestEnums.cs": {
+    "mtime": 1787464868.388677,
+    "seen": 1797187573.013091,
+    "ast_hash": "545e471fe229b6e4e89a607c3ac3f7f3",
+    "semantic_hash": "545e471fe229b6e4e89a607c3ac3f7f3"
+  },
+  "Coding.Domain/Enums/ConversationType.cs": {
+    "mtime": 1784883474.1723452,
+    "seen": 1797187573.0131168,
+    "ast_hash": "f9b3018ccf1c4dbb67599765b1268d30",
+    "semantic_hash": "f9b3018ccf1c4dbb67599765b1268d30"
+  },
+  "Coding.Domain/Enums/DebuggingEnums.cs": {
+    "mtime": 1787461756.9814,
+    "seen": 1797187573.013143,
+    "ast_hash": "066de2de955ad5a4bb165378d6f0491d",
+    "semantic_hash": "066de2de955ad5a4bb165378d6f0491d"
+  },
+  "Coding.Domain/Enums/FileSize.cs": {
+    "mtime": 1784122873.4908955,
+    "seen": 1797187573.0131688,
+    "ast_hash": "ab6de8bcc016c770f9d87db2805cc82d",
+    "semantic_hash": "ab6de8bcc016c770f9d87db2805cc82d"
+  },
+  "Coding.Domain/Enums/InvitationStatus.cs": {
+    "mtime": 1783932118.9567976,
+    "seen": 1797187573.013195,
+    "ast_hash": "17e7d118a760d7059a7980a9d4c1a72e",
+    "semantic_hash": "17e7d118a760d7059a7980a9d4c1a72e"
+  },
+  "Coding.Domain/Enums/KnowledgeGraphEnums.cs": {
+    "mtime": 1787460243.9593718,
+    "seen": 1797187573.01322,
+    "ast_hash": "69fa380d259f7141f3e39d3fe45ef0fd",
+    "semantic_hash": "69fa380d259f7141f3e39d3fe45ef0fd"
+  },
+  "Coding.Domain/Enums/LiveRoomEnums.cs": {
+    "mtime": 1787469480.0826669,
+    "seen": 1797187573.01325,
+    "ast_hash": "1eae114388914256c74b36ea5352e1b2",
+    "semantic_hash": "1eae114388914256c74b36ea5352e1b2"
+  },
+  "Coding.Domain/Enums/MarketplaceEnums.cs": {
+    "mtime": 1787429971.9782326,
+    "seen": 1797187573.013302,
+    "ast_hash": "ccdccd38cd4b32d720d521120868ab5f",
+    "semantic_hash": "ccdccd38cd4b32d720d521120868ab5f"
+  },
+  "Coding.Domain/Enums/ModerationEnums.cs": {
+    "mtime": 1787470072.3486881,
+    "seen": 1797187573.013333,
+    "ast_hash": "d55b8dec25a28cf4837da0a457caf7e6",
+    "semantic_hash": "d55b8dec25a28cf4837da0a457caf7e6"
+  },
+  "Coding.Domain/Enums/NotificationType.cs": {
+    "mtime": 1787472625.9748054,
+    "seen": 1797187573.013361,
+    "ast_hash": "4c4f64164ede15af299b3e5ce2bbaa82",
+    "semantic_hash": "4c4f64164ede15af299b3e5ce2bbaa82"
+  },
+  "Coding.Domain/Enums/PostType.cs": {
+    "mtime": 1787424160.4705667,
+    "seen": 1797187573.013388,
+    "ast_hash": "bf8f614291cf917b3a2ed1192632f979",
+    "semantic_hash": "bf8f614291cf917b3a2ed1192632f979"
+  },
+  "Coding.Domain/Enums/ProjectPlannerEnums.cs": {
+    "mtime": 1787459101.123563,
+    "seen": 1797187573.013429,
+    "ast_hash": "77a229b7b72cada55993a8de6ece58a5",
+    "semantic_hash": "77a229b7b72cada55993a8de6ece58a5"
+  },
+  "Coding.Domain/Enums/ProjectRole.cs": {
+    "mtime": 1787426113.3151453,
+    "seen": 1797187573.01347,
+    "ast_hash": "a3958a8976908e29b5109d103de6ecc6",
+    "semantic_hash": "a3958a8976908e29b5109d103de6ecc6"
+  },
+  "Coding.Domain/Enums/ProjectStatus.cs": {
+    "mtime": 1787426455.4429286,
+    "seen": 1797187573.013503,
+    "ast_hash": "83fefdbd24f924c83a6ef2900c62593c",
+    "semantic_hash": "83fefdbd24f924c83a6ef2900c62593c"
+  },
+  "Coding.Domain/Enums/ProjectTaskPriority.cs": {
+    "mtime": 1784886922.9464197,
+    "seen": 1797187573.013534,
+    "ast_hash": "fe0a8616c12ecf864b171c5b3d2da4bf",
+    "semantic_hash": "fe0a8616c12ecf864b171c5b3d2da4bf"
+  },
+  "Coding.Domain/Enums/ProjectTaskStatus.cs": {
+    "mtime": 1784886922.7476928,
+    "seen": 1797187573.013563,
+    "ast_hash": "0d57396b3235196d82a061c3f2121e35",
+    "semantic_hash": "0d57396b3235196d82a061c3f2121e35"
+  },
+  "Coding.Domain/Enums/PullRequestStatus.cs": {
+    "mtime": 1787427518.7932882,
+    "seen": 1797187573.013592,
+    "ast_hash": "4078a2de4e7aebf42ce47e62ee24bfaf",
+    "semantic_hash": "4078a2de4e7aebf42ce47e62ee24bfaf"
+  },
+  "Coding.Domain/Enums/ScreenshotGenerationEnums.cs": {
+    "mtime": 1787467400.400508,
+    "seen": 1797187573.013623,
+    "ast_hash": "27b4373a07128a2146fe4ee1255ba551",
+    "semantic_hash": "27b4373a07128a2146fe4ee1255ba551"
+  },
+  "Coding.Domain/Enums/UserStatus.cs": {
+    "mtime": 1787265500.7447698,
+    "seen": 1797187573.013654,
+    "ast_hash": "103d52926d4d896fcd5b887743a5d0ea",
+    "semantic_hash": "103d52926d4d896fcd5b887743a5d0ea"
+  },
+  "Coding.Domain/Enums/ViewType.cs": {
+    "mtime": 1784122873.497183,
+    "seen": 1797187573.0136828,
+    "ast_hash": "7df312ce7b04beec2110cf5e6b08451c",
+    "semantic_hash": "7df312ce7b04beec2110cf5e6b08451c"
+  },
+  "Coding.Domain/Enums/WorkspaceNodeType.cs": {
+    "mtime": 1784650300.4031084,
+    "seen": 1797187573.013709,
+    "ast_hash": "2ae508e69b0c0940c5b6a4864cf259c9",
+    "semantic_hash": "2ae508e69b0c0940c5b6a4864cf259c9"
+  },
+  "Coding.Domain/Enums/WorkspaceRole.cs": {
+    "mtime": 1783932118.9542668,
+    "seen": 1797187573.0137339,
+    "ast_hash": "9fea5491a33ba573ba5547f30fb3f7eb",
+    "semantic_hash": "9fea5491a33ba573ba5547f30fb3f7eb"
+  },
+  "Coding.Domain/Models/AIRequest.cs": {
+    "mtime": 1786361214.3483965,
+    "seen": 1797187573.013768,
+    "ast_hash": "027a4ef4b032508a068a6cd544f7b4b0",
+    "semantic_hash": "027a4ef4b032508a068a6cd544f7b4b0"
+  },
+  "Coding.Domain/Models/AIResponse.cs": {
+    "mtime": 1786361227.632885,
+    "seen": 1797187573.013809,
+    "ast_hash": "4f74e94e300b7da0c4c56da2a481cac6",
+    "semantic_hash": "4f74e94e300b7da0c4c56da2a481cac6"
+  },
+  "Coding.Domain/Models/AccountToken.cs": {
+    "mtime": 1784617537.1577563,
+    "seen": 1797187573.0138361,
+    "ast_hash": "378d7b7db4d4581bb26e32ce62484e08",
+    "semantic_hash": "378d7b7db4d4581bb26e32ce62484e08"
+  },
+  "Coding.Domain/Models/Achievement.cs": {
+    "mtime": 1787434802.9365432,
+    "seen": 1797187573.013862,
+    "ast_hash": "19d56d5ee6ea15d6a86932b2b550b667",
+    "semantic_hash": "19d56d5ee6ea15d6a86932b2b550b667"
+  },
+  "Coding.Domain/Models/ActivityLog.cs": {
+    "mtime": 1784886923.7415717,
+    "seen": 1797187573.013888,
+    "ast_hash": "3eac2e8c724b9f3c7c13b91df8123e71",
+    "semantic_hash": "3eac2e8c724b9f3c7c13b91df8123e71"
+  },
+  "Coding.Domain/Models/AiAgentRun.cs": {
+    "mtime": 1785518969.1962063,
+    "seen": 1797187573.013914,
+    "ast_hash": "2e17069145b344b0129943d9fdc918e6",
+    "semantic_hash": "2e17069145b344b0129943d9fdc918e6"
+  },
+  "Coding.Domain/Models/AiAgentStep.cs": {
+    "mtime": 1785518973.5979085,
+    "seen": 1797187573.0139399,
+    "ast_hash": "cbf1684ebaef3d52ab2372e1d5900f9a",
+    "semantic_hash": "cbf1684ebaef3d52ab2372e1d5900f9a"
+  },
+  "Coding.Domain/Models/AiApprovalRequest.cs": {
+    "mtime": 1785518985.6745443,
+    "seen": 1797187573.013966,
+    "ast_hash": "9066a75429de1fe9130402294723621f",
+    "semantic_hash": "9066a75429de1fe9130402294723621f"
+  },
+  "Coding.Domain/Models/AiConversation.cs": {
+    "mtime": 1784893251.4413483,
+    "seen": 1797187573.0140202,
+    "ast_hash": "7ca0b8910fb1135b556e4e00e65c36e2",
+    "semantic_hash": "7ca0b8910fb1135b556e4e00e65c36e2"
+  },
+  "Coding.Domain/Models/AiMessage.cs": {
+    "mtime": 1784893251.4419427,
+    "seen": 1797187573.0140748,
+    "ast_hash": "f5afed3a91108510375ee02ef9572284",
+    "semantic_hash": "f5afed3a91108510375ee02ef9572284"
+  },
+  "Coding.Domain/Models/AiPatch.cs": {
+    "mtime": 1785518992.0284226,
+    "seen": 1797187573.0141098,
+    "ast_hash": "71ab5b47e8a032f8c64decb0a006e74b",
+    "semantic_hash": "71ab5b47e8a032f8c64decb0a006e74b"
+  },
+  "Coding.Domain/Models/AiReviewFinding.cs": {
+    "mtime": 1785518998.9917586,
+    "seen": 1797187573.014143,
+    "ast_hash": "7c836fda6496bfc0469e839e4db38924",
+    "semantic_hash": "7c836fda6496bfc0469e839e4db38924"
+  },
+  "Coding.Domain/Models/AiToolCall.cs": {
+    "mtime": 1785518979.9872382,
+    "seen": 1797187573.0141811,
+    "ast_hash": "8b6f09ffdf38af5a1a7d5f6be601df58",
+    "semantic_hash": "8b6f09ffdf38af5a1a7d5f6be601df58"
+  },
+  "Coding.Domain/Models/AiUiGeneration.cs": {
+    "mtime": 1787468164.801915,
+    "seen": 1797187573.0142322,
+    "ast_hash": "4caf4804069cab49f0104db6a93fab8a",
+    "semantic_hash": "4caf4804069cab49f0104db6a93fab8a"
+  },
+  "Coding.Domain/Models/AiUsageRecord.cs": {
+    "mtime": 1784893251.4424942,
+    "seen": 1797187573.01427,
+    "ast_hash": "8734353de652c6d5f42a266ffb4ba3a6",
+    "semantic_hash": "8734353de652c6d5f42a266ffb4ba3a6"
+  },
+  "Coding.Domain/Models/AutonomousTestRun.cs": {
+    "mtime": 1787464785.149593,
+    "seen": 1797187573.014316,
+    "ast_hash": "f85ecf94a56d6594bfc40d4dc6ffe904",
+    "semantic_hash": "f85ecf94a56d6594bfc40d4dc6ffe904"
+  },
+  "Coding.Domain/Models/BaseEntity/Base.cs": {
+    "mtime": 1784263458.7415345,
+    "seen": 1797187573.014355,
+    "ast_hash": "884edb0977ba7bfd8b9d21fa62db6c0a",
+    "semantic_hash": "884edb0977ba7bfd8b9d21fa62db6c0a"
+  },
+  "Coding.Domain/Models/ChatAttachment.cs": {
+    "mtime": 1786976848.4320905,
+    "seen": 1797187573.0144022,
+    "ast_hash": "4acd8640fa8e832476e7146e8d122744",
+    "semantic_hash": "4acd8640fa8e832476e7146e8d122744"
+  },
+  "Coding.Domain/Models/ChatMessage.cs": {
+    "mtime": 1786976848.432458,
+    "seen": 1797187573.014443,
+    "ast_hash": "c1f6d83ead42c1536494a3f7f4db4f3e",
+    "semantic_hash": "c1f6d83ead42c1536494a3f7f4db4f3e"
+  },
+  "Coding.Domain/Models/CodeHistory.cs": {
+    "mtime": 1786361236.5892649,
+    "seen": 1797187573.014488,
+    "ast_hash": "b7a18b783a606f68fa35b55090270ec5",
+    "semantic_hash": "b7a18b783a606f68fa35b55090270ec5"
+  },
+  "Coding.Domain/Models/CodingSession.cs": {
+    "mtime": 1784914883.5719564,
+    "seen": 1797187573.01453,
+    "ast_hash": "8c6aca12b1b9ff7e684385c529797e78",
+    "semantic_hash": "8c6aca12b1b9ff7e684385c529797e78"
+  },
+  "Coding.Domain/Models/CollaborativeDocumentSnapshot.cs": {
+    "mtime": 1785641564.196294,
+    "seen": 1797187573.01458,
+    "ast_hash": "a081bc6defb74acea9832a5f0b0ae0e4",
+    "semantic_hash": "a081bc6defb74acea9832a5f0b0ae0e4"
+  },
+  "Coding.Domain/Models/CollaborativeDocumentUpdate.cs": {
+    "mtime": 1785641564.4391048,
+    "seen": 1797187573.0146198,
+    "ast_hash": "aee382b7b15eb48e5179864c756f6d76",
+    "semantic_hash": "aee382b7b15eb48e5179864c756f6d76"
+  },
+  "Coding.Domain/Models/ContentReport.cs": {
+    "mtime": 1787470072.3491566,
+    "seen": 1797187573.014675,
+    "ast_hash": "d8e75fb68ddd51642515d63b937d31ee",
+    "semantic_hash": "d8e75fb68ddd51642515d63b937d31ee"
+  },
+  "Coding.Domain/Models/Conversation.cs": {
+    "mtime": 1784883474.5746238,
+    "seen": 1797187573.0147111,
+    "ast_hash": "6881143049bf06e1950f39bb1fa94dc0",
+    "semantic_hash": "6881143049bf06e1950f39bb1fa94dc0"
+  },
+  "Coding.Domain/Models/ConversationParticipant.cs": {
+    "mtime": 1784883474.8170478,
+    "seen": 1797187573.014737,
+    "ast_hash": "79ed7f7c0e3d63db3475e0e6a9b444d0",
+    "semantic_hash": "79ed7f7c0e3d63db3475e0e6a9b444d0"
+  },
+  "Coding.Domain/Models/DebuggingIncident.cs": {
+    "mtime": 1787462420.096566,
+    "seen": 1797187573.014776,
+    "ast_hash": "13df18369cde29d3930ce9f5f498b8a5",
+    "semantic_hash": "13df18369cde29d3930ce9f5f498b8a5"
+  },
+  "Coding.Domain/Models/DeveloperProfile.cs": {
+    "mtime": 1787458339.8670871,
+    "seen": 1797187573.014813,
+    "ast_hash": "bdc705f77f5efea3829079455cdb36f4",
+    "semantic_hash": "bdc705f77f5efea3829079455cdb36f4"
+  },
+  "Coding.Domain/Models/FileContent.cs": {
+    "mtime": 1787428868.7702405,
+    "seen": 1797187573.014848,
+    "ast_hash": "575d1135009af0464d7a5cd763611107",
+    "semantic_hash": "575d1135009af0464d7a5cd763611107"
+  },
+  "Coding.Domain/Models/FileItem.cs": {
+    "mtime": 1786361244.8464854,
+    "seen": 1797187573.0148869,
+    "ast_hash": "beb4ca0ae95d4434d89c5c11a0e82fb9",
+    "semantic_hash": "beb4ca0ae95d4434d89c5c11a0e82fb9"
+  },
+  "Coding.Domain/Models/FileVersion.cs": {
+    "mtime": 1787428868.7713711,
+    "seen": 1797187573.0149179,
+    "ast_hash": "3f77db6f423b5678a74ab6ec7b4a2deb",
+    "semantic_hash": "3f77db6f423b5678a74ab6ec7b4a2deb"
+  },
+  "Coding.Domain/Models/Folder.cs": {
+    "mtime": 1786361253.7650423,
+    "seen": 1797187573.014954,
+    "ast_hash": "187600d9c086f332b179ac49b6c5a1ae",
+    "semantic_hash": "187600d9c086f332b179ac49b6c5a1ae"
+  },
+  "Coding.Domain/Models/GitCommit.cs": {
+    "mtime": 1786361262.5817342,
+    "seen": 1797187573.01499,
+    "ast_hash": "0a89b360e2e545ce3141d0aa79af0759",
+    "semantic_hash": "0a89b360e2e545ce3141d0aa79af0759"
+  },
+  "Coding.Domain/Models/Invitation.cs": {
+    "mtime": 1786361267.236796,
+    "seen": 1797187573.0150242,
+    "ast_hash": "793652c36aff2d4648ab8e6ab0b8f32c",
+    "semantic_hash": "793652c36aff2d4648ab8e6ab0b8f32c"
+  },
+  "Coding.Domain/Models/KnowledgeGraph.cs": {
+    "mtime": 1787460243.9597042,
+    "seen": 1797187573.015061,
+    "ast_hash": "8d92b0ff2ca961908e4b23c45a6a4841",
+    "semantic_hash": "8d92b0ff2ca961908e4b23c45a6a4841"
+  },
+  "Coding.Domain/Models/LiveCodingRoom.cs": {
+    "mtime": 1787469480.083193,
+    "seen": 1797187573.015098,
+    "ast_hash": "a049337978ab9c93f3cfcaa47a951580",
+    "semantic_hash": "a049337978ab9c93f3cfcaa47a951580"
+  },
+  "Coding.Domain/Models/MarketplaceItem.cs": {
+    "mtime": 1787429971.979185,
+    "seen": 1797187573.015132,
+    "ast_hash": "58210a46c4a89f1b16d8b45426b09689",
+    "semantic_hash": "58210a46c4a89f1b16d8b45426b09689"
+  },
+  "Coding.Domain/Models/Message.cs": {
+    "mtime": 1786361282.472118,
+    "seen": 1797187573.01516,
+    "ast_hash": "1f33962ba8efaaeeb7d524e09a36593d",
+    "semantic_hash": "1f33962ba8efaaeeb7d524e09a36593d"
+  },
+  "Coding.Domain/Models/MessageReadReceipt.cs": {
+    "mtime": 1784883475.2554398,
+    "seen": 1797187573.0151858,
+    "ast_hash": "4f56789b45858b9946d96dc44e32d9b7",
+    "semantic_hash": "4f56789b45858b9946d96dc44e32d9b7"
+  },
+  "Coding.Domain/Models/Nofication.cs": {
+    "mtime": 1787472625.9757876,
+    "seen": 1797187573.015212,
+    "ast_hash": "6f40e329b348dd5862d2b7590adb8dda",
+    "semantic_hash": "6f40e329b348dd5862d2b7590adb8dda"
+  },
+  "Coding.Domain/Models/ProgrammingLanguage.cs": {
+    "mtime": 1786976848.4327507,
+    "seen": 1797187573.0152378,
+    "ast_hash": "8613245aa6a644a9764214e0ffe0257d",
+    "semantic_hash": "8613245aa6a644a9764214e0ffe0257d"
+  },
+  "Coding.Domain/Models/Project.cs": {
+    "mtime": 1788156757.5860975,
+    "seen": 1797187573.015266,
+    "ast_hash": "dc1bd8e0997505af54b6e3d457328822",
+    "semantic_hash": "dc1bd8e0997505af54b6e3d457328822"
+  },
+  "Coding.Domain/Models/ProjectDatabaseMigration.cs": {
+    "mtime": 1788156757.5849562,
+    "seen": 1797187573.015293,
+    "ast_hash": "8e3bca5caeb837beaa24d2b9d2d770cc",
+    "semantic_hash": "8e3bca5caeb837beaa24d2b9d2d770cc"
+  },
+  "Coding.Domain/Models/ProjectDeployment.cs": {
+    "mtime": 1787552162.276962,
+    "seen": 1797187573.015342,
+    "ast_hash": "27071d2c3e6594a6c09015fdad7048bc",
+    "semantic_hash": "27071d2c3e6594a6c09015fdad7048bc"
+  },
+  "Coding.Domain/Models/ProjectInvitation.cs": {
+    "mtime": 1787426097.3220282,
+    "seen": 1797187573.015378,
+    "ast_hash": "1d11b257440c06f40e811d86ed998b93",
+    "semantic_hash": "1d11b257440c06f40e811d86ed998b93"
+  },
+  "Coding.Domain/Models/ProjectMember.cs": {
+    "mtime": 1784631044.6767042,
+    "seen": 1797187573.015409,
+    "ast_hash": "7943eb7db0a455a71f7c418d92336ace",
+    "semantic_hash": "7943eb7db0a455a71f7c418d92336ace"
+  },
+  "Coding.Domain/Models/ProjectPlan.cs": {
+    "mtime": 1787459101.1253557,
+    "seen": 1797187573.015438,
+    "ast_hash": "a19b5fae52e149d78f4a6c2ac1fbd5d7",
+    "semantic_hash": "a19b5fae52e149d78f4a6c2ac1fbd5d7"
+  },
+  "Coding.Domain/Models/ProjectTask.cs": {
+    "mtime": 1787459101.1274524,
+    "seen": 1797187573.015465,
+    "ast_hash": "628a7d750f83d607c01cee982a3beea4",
+    "semantic_hash": "628a7d750f83d607c01cee982a3beea4"
+  },
+  "Coding.Domain/Models/ProjectView.cs": {
+    "mtime": 1787473034.3751833,
+    "seen": 1797187573.0154922,
+    "ast_hash": "d5c5f8e2e87245f2ed992af63aebb7fc",
+    "semantic_hash": "d5c5f8e2e87245f2ed992af63aebb7fc"
+  },
+  "Coding.Domain/Models/PullRequest.cs": {
+    "mtime": 1787427518.7939563,
+    "seen": 1797187573.015519,
+    "ast_hash": "5337fb910c85a45808514b1c194000b9",
+    "semantic_hash": "5337fb910c85a45808514b1c194000b9"
+  },
+  "Coding.Domain/Models/RefreshToken.cs": {
+    "mtime": 1788157292.7498224,
+    "seen": 1797187573.0155468,
+    "ast_hash": "3b99528d1ac6870d545466d4995edd69",
+    "semantic_hash": "3b99528d1ac6870d545466d4995edd69"
+  },
+  "Coding.Domain/Models/Role.cs": {
+    "mtime": 1786361319.8212194,
+    "seen": 1797187573.015574,
+    "ast_hash": "c85428773a5607bc66fd52313941f63b",
+    "semantic_hash": "c85428773a5607bc66fd52313941f63b"
+  },
+  "Coding.Domain/Models/SavedProject.cs": {
+    "mtime": 1787472324.527339,
+    "seen": 1797187573.015601,
+    "ast_hash": "cf50b7c9bf8a39bf77fac4050e236cdc",
+    "semantic_hash": "cf50b7c9bf8a39bf77fac4050e236cdc"
+  },
+  "Coding.Domain/Models/ScreenshotCodeGeneration.cs": {
+    "mtime": 1787467400.4010887,
+    "seen": 1797187573.015628,
+    "ast_hash": "45b23c54f16fde26bcbdb0b5243a371c",
+    "semantic_hash": "45b23c54f16fde26bcbdb0b5243a371c"
+  },
+  "Coding.Domain/Models/SocialPost.cs": {
+    "mtime": 1787424160.4715962,
+    "seen": 1797187573.015674,
+    "ast_hash": "6ee2d19d6d4d70c4de91013c4dc04dfa",
+    "semantic_hash": "6ee2d19d6d4d70c4de91013c4dc04dfa"
+  },
+  "Coding.Domain/Models/TaskAssignee.cs": {
+    "mtime": 1784886923.342283,
+    "seen": 1797187573.0157208,
+    "ast_hash": "9e770918c9467e691862dbad6bd27f77",
+    "semantic_hash": "9e770918c9467e691862dbad6bd27f77"
+  },
+  "Coding.Domain/Models/TaskComment.cs": {
+    "mtime": 1784886923.5416956,
+    "seen": 1797187573.0157492,
+    "ast_hash": "6a63a08f3248685620f4a452d3ac74fc",
+    "semantic_hash": "6a63a08f3248685620f4a452d3ac74fc"
+  },
+  "Coding.Domain/Models/User.cs": {
+    "mtime": 1787580236.534825,
+    "seen": 1797187573.015778,
+    "ast_hash": "ac593518af118b5d62a2e0951e331438",
+    "semantic_hash": "ac593518af118b5d62a2e0951e331438"
+  },
+  "Coding.Domain/Models/UserBan.cs": {
+    "mtime": 1787265500.7452655,
+    "seen": 1797187573.015815,
+    "ast_hash": "78ca4e227a0f9bb8b6526f5a9e955460",
+    "semantic_hash": "78ca4e227a0f9bb8b6526f5a9e955460"
+  },
+  "Coding.Domain/Models/UserBlock.cs": {
+    "mtime": 1787425427.9080963,
+    "seen": 1797187573.015855,
+    "ast_hash": "693a656c31edf8115ae2a581fbdc1c94",
+    "semantic_hash": "693a656c31edf8115ae2a581fbdc1c94"
+  },
+  "Coding.Domain/Models/UserFollow.cs": {
+    "mtime": 1787334828.1839955,
+    "seen": 1797187573.0158908,
+    "ast_hash": "b082fc945757d757fcf399fe4db0ea04",
+    "semantic_hash": "b082fc945757d757fcf399fe4db0ea04"
+  },
+  "Coding.Domain/Models/UserNotificationPreference.cs": {
+    "mtime": 1784883475.516701,
+    "seen": 1797187573.015923,
+    "ast_hash": "f3c2080b721775f502c97bead26a88aa",
+    "semantic_hash": "f3c2080b721775f502c97bead26a88aa"
+  },
+  "Coding.Domain/Models/UserPreference.cs": {
+    "mtime": 1784947932.7148476,
+    "seen": 1797187573.015955,
+    "ast_hash": "619c4600a757b380dd569d3e573d48bb",
+    "semantic_hash": "619c4600a757b380dd569d3e573d48bb"
+  },
+  "Coding.Domain/Models/UserRole.cs": {
+    "mtime": 1786361326.3917325,
+    "seen": 1797187573.015985,
+    "ast_hash": "33325dc74dd1c5b65a95c0b12de53b0a",
+    "semantic_hash": "33325dc74dd1c5b65a95c0b12de53b0a"
+  },
+  "Coding.Domain/Models/UserSession.cs": {
+    "mtime": 1784947932.914862,
+    "seen": 1797187573.016017,
+    "ast_hash": "e248957cea3a308b1561584625e7b63a",
+    "semantic_hash": "e248957cea3a308b1561584625e7b63a"
+  },
+  "Coding.Domain/Models/Workspace.cs": {
+    "mtime": 1786361339.998094,
+    "seen": 1797187573.016049,
+    "ast_hash": "81bb2cd6a11dbdb9fa9e780a132faf54",
+    "semantic_hash": "81bb2cd6a11dbdb9fa9e780a132faf54"
+  },
+  "Coding.Domain/Models/WorkspaceMember.cs": {
+    "mtime": 1786361357.128865,
+    "seen": 1797187573.01608,
+    "ast_hash": "d3bf365caf2f03b9fbb34b74783d9aff",
+    "semantic_hash": "d3bf365caf2f03b9fbb34b74783d9aff"
+  },
+  "Coding.Domain/Models/WorkspaceNode.cs": {
+    "mtime": 1784650300.6089995,
+    "seen": 1797187573.016108,
+    "ast_hash": "7374f9a790327a642a5161a1ad482b7b",
+    "semantic_hash": "7374f9a790327a642a5161a1ad482b7b"
+  },
+  "Coding.Domain/Services/AchievementPolicy.cs": {
+    "mtime": 1787435163.1525192,
+    "seen": 1797187573.0161338,
+    "ast_hash": "57ab18bb662c5ae3d0dbf03223507e1d",
+    "semantic_hash": "57ab18bb662c5ae3d0dbf03223507e1d"
+  },
+  "Coding.Domain/Services/LiveRoomLifecycle.cs": {
+    "mtime": 1787430935.1426861,
+    "seen": 1797187573.016169,
+    "ast_hash": "a0e1fef8fefea7f932f1294d5a1ec870",
+    "semantic_hash": "a0e1fef8fefea7f932f1294d5a1ec870"
+  },
+  "Coding.Domain/Services/MentorRecommendationPolicy.cs": {
+    "mtime": 1787458365.291482,
+    "seen": 1797187573.016211,
+    "ast_hash": "3e0426932b7e85fd25a10d85d5761574",
+    "semantic_hash": "3e0426932b7e85fd25a10d85d5761574"
+  },
+  "Coding.Domain/Services/ModerationLifecycle.cs": {
+    "mtime": 1787470149.6218889,
+    "seen": 1797187573.016238,
+    "ast_hash": "5bb05b6146f585802e9fa4fb2941c3bf",
+    "semantic_hash": "5bb05b6146f585802e9fa4fb2941c3bf"
+  },
+  "Coding.Domain/Services/ProjectLifecycle.cs": {
+    "mtime": 1787426455.4444692,
+    "seen": 1797187573.016264,
+    "ast_hash": "fe5f4881dbae94e64a23365d17d80eb1",
+    "semantic_hash": "fe5f4881dbae94e64a23365d17d80eb1"
+  },
+  "Coding.Domain/Services/ProjectPlanPolicy.cs": {
+    "mtime": 1787459146.6680264,
+    "seen": 1797187573.0162969,
+    "ast_hash": "ed04108001a552d4016a75ad8e93aa21",
+    "semantic_hash": "ed04108001a552d4016a75ad8e93aa21"
+  },
+  "Coding.Infrastructure/Achievements/AchievementBackfillService.cs": {
+    "mtime": 1787435345.295113,
+    "seen": 1797187573.016336,
+    "ast_hash": "e48624ec3330c4b0ff713039f4abcda3",
+    "semantic_hash": "e48624ec3330c4b0ff713039f4abcda3"
+  },
+  "Coding.Infrastructure/Achievements/AchievementEvaluator.cs": {
+    "mtime": 1787472878.8602698,
+    "seen": 1797187573.0163682,
+    "ast_hash": "7f7db675263fd7bd2a806cfe91b2c0e7",
+    "semantic_hash": "7f7db675263fd7bd2a806cfe91b2c0e7"
+  },
+  "Coding.Infrastructure/Achievements/AchievementHandlers.cs": {
+    "mtime": 1787435345.2903118,
+    "seen": 1797187573.0163999,
+    "ast_hash": "7ae1b98f8cef91b6916a1e5a36459b2b",
+    "semantic_hash": "7ae1b98f8cef91b6916a1e5a36459b2b"
+  },
+  "Coding.Infrastructure/Activities/ActivityLogging.cs": {
+    "mtime": 1787221528.8843968,
+    "seen": 1797187573.016439,
+    "ast_hash": "a8b8a5c526b78ebf10cef1b64530fba0",
+    "semantic_hash": "a8b8a5c526b78ebf10cef1b64530fba0"
+  },
+  "Coding.Infrastructure/Administration/AdminHandlers.cs": {
+    "mtime": 1787472639.4624844,
+    "seen": 1797187573.0164921,
+    "ast_hash": "856efbdf5473a1cb2516974e790c7db9",
+    "semantic_hash": "856efbdf5473a1cb2516974e790c7db9"
+  },
+  "Coding.Infrastructure/AiAgent/AiAgentServiceRegistration.cs": {
+    "mtime": 1786361371.9394646,
+    "seen": 1797187573.0165288,
+    "ast_hash": "095cbacd8ae02bb7b07173367a4dd7ea",
+    "semantic_hash": "095cbacd8ae02bb7b07173367a4dd7ea"
+  },
+  "Coding.Infrastructure/AiAgent/AiApprovalService.cs": {
+    "mtime": 1786976848.4343026,
+    "seen": 1797187573.0166101,
+    "ast_hash": "3099ac11c7c622f718eec1ccbecb4f87",
+    "semantic_hash": "3099ac11c7c622f718eec1ccbecb4f87"
+  },
+  "Coding.Infrastructure/AiAgent/AiPathGuard.cs": {
+    "mtime": 1785521314.388857,
+    "seen": 1797187573.016667,
+    "ast_hash": "dcbf7880548f7dc9b02798a448c9a628",
+    "semantic_hash": "dcbf7880548f7dc9b02798a448c9a628"
+  },
+  "Coding.Infrastructure/AiAgent/AiReadToolGuard.cs": {
+    "mtime": 1785521400.752948,
+    "seen": 1797187573.016721,
+    "ast_hash": "823131500d7bbe65a6a320c9d484d350",
+    "semantic_hash": "823131500d7bbe65a6a320c9d484d350"
+  },
+  "Coding.Infrastructure/AiAgent/AiRiskPolicy.cs": {
+    "mtime": 1785521558.6429055,
+    "seen": 1797187573.01676,
+    "ast_hash": "63b8a28543a5f77f96258d8d7560102c",
+    "semantic_hash": "63b8a28543a5f77f96258d8d7560102c"
+  },
+  "Coding.Infrastructure/AiAgent/AiSecretRedactionService.cs": {
+    "mtime": 1787474878.692734,
+    "seen": 1797187573.016824,
+    "ast_hash": "3a2bf1feda6c2c904deb8002e1488fa3",
+    "semantic_hash": "3a2bf1feda6c2c904deb8002e1488fa3"
+  },
+  "Coding.Infrastructure/AiAgent/AiToolApprovalPolicy.cs": {
+    "mtime": 1785521565.3879304,
+    "seen": 1797187573.01688,
+    "ast_hash": "acfbfb1204a406cfa5742d662862416e",
+    "semantic_hash": "acfbfb1204a406cfa5742d662862416e"
+  },
+  "Coding.Infrastructure/AiAgent/AiToolAuthorizationService.cs": {
+    "mtime": 1785521353.297444,
+    "seen": 1797187573.016916,
+    "ast_hash": "289bb45ec856b3cd9058c3689786b7c3",
+    "semantic_hash": "289bb45ec856b3cd9058c3689786b7c3"
+  },
+  "Coding.Infrastructure/AiAgent/AiToolExecutionService.cs": {
+    "mtime": 1787475031.2130044,
+    "seen": 1797187573.0169542,
+    "ast_hash": "37c98d701435519751a39201f4184d42",
+    "semantic_hash": "37c98d701435519751a39201f4184d42"
+  },
+  "Coding.Infrastructure/AiAgent/AiToolRegistry.cs": {
+    "mtime": 1785521325.289751,
+    "seen": 1797187573.017,
+    "ast_hash": "6a6c4dae19d2731ec23d25112eda284c",
+    "semantic_hash": "6a6c4dae19d2731ec23d25112eda284c"
+  },
+  "Coding.Infrastructure/AiAgent/Tools/GetDatabaseSchemaTool.cs": {
+    "mtime": 1787426250.216975,
+    "seen": 1797187573.017041,
+    "ast_hash": "ca41108e7f588dda4e27c211433a6213",
+    "semantic_hash": "ca41108e7f588dda4e27c211433a6213"
+  },
+  "Coding.Infrastructure/AiAgent/Tools/GetExecutionResultTool.cs": {
+    "mtime": 1788177221.6372478,
+    "seen": 1797187573.017087,
+    "ast_hash": "ec4470e7db087560c50fb82f06c0f97e",
+    "semantic_hash": "ec4470e7db087560c50fb82f06c0f97e"
+  },
+  "Coding.Infrastructure/AiAgent/Tools/GetFileVersionsTool.cs": {
+    "mtime": 1787426187.6699665,
+    "seen": 1797187573.017121,
+    "ast_hash": "68a327ad6b449c9777b6a8f3ffa31369",
+    "semantic_hash": "68a327ad6b449c9777b6a8f3ffa31369"
+  },
+  "Coding.Infrastructure/AiAgent/Tools/GetProjectMembersTool.cs": {
+    "mtime": 1787426187.6904526,
+    "seen": 1797187573.017153,
+    "ast_hash": "458dd9581009bc7cbd9b7e8235123ae0",
+    "semantic_hash": "458dd9581009bc7cbd9b7e8235123ae0"
+  },
+  "Coding.Infrastructure/AiAgent/Tools/GetProjectTreeTool.cs": {
+    "mtime": 1787426187.6969702,
+    "seen": 1797187573.017185,
+    "ast_hash": "6aaa6a238a1066b55e55e0ace589962a",
+    "semantic_hash": "6aaa6a238a1066b55e55e0ace589962a"
+  },
+  "Coding.Infrastructure/AiAgent/Tools/GetRecentActivityTool.cs": {
+    "mtime": 1787474999.964396,
+    "seen": 1797187573.017226,
+    "ast_hash": "4d897d302381af86a1f63e00caab7069",
+    "semantic_hash": "4d897d302381af86a1f63e00caab7069"
+  },
+  "Coding.Infrastructure/AiAgent/Tools/ReadFileRangeTool.cs": {
+    "mtime": 1787426187.7085614,
+    "seen": 1797187573.0172648,
+    "ast_hash": "206028dbc470d39a2791b3e9c8778b87",
+    "semantic_hash": "206028dbc470d39a2791b3e9c8778b87"
+  },
+  "Coding.Infrastructure/AiAgent/Tools/ReadFileTool.cs": {
+    "mtime": 1787426187.7144485,
+    "seen": 1797187573.017308,
+    "ast_hash": "c96fdf954a8506aeded84fbce29a53ac",
+    "semantic_hash": "c96fdf954a8506aeded84fbce29a53ac"
+  },
+  "Coding.Infrastructure/AiAgent/Tools/SearchCodeTool.cs": {
+    "mtime": 1787426187.719928,
+    "seen": 1797187573.0173461,
+    "ast_hash": "5b7b9c99581d3a75456afa22dd7c454f",
+    "semantic_hash": "5b7b9c99581d3a75456afa22dd7c454f"
+  },
+  "Coding.Infrastructure/AiAgent/TypeAiToolDescriptorSource.cs": {
+    "mtime": 1785521522.7878466,
+    "seen": 1797187573.01739,
+    "ast_hash": "4e94d942c45991b5a03c2972984dd004",
+    "semantic_hash": "4e94d942c45991b5a03c2972984dd004"
+  },
+  "Coding.Infrastructure/AiAssistant/AiAssistantServices.cs": {
+    "mtime": 1787475057.2693462,
+    "seen": 1797187573.017428,
+    "ast_hash": "f30d74cd15e24a066c824c7d52e7aaec",
+    "semantic_hash": "f30d74cd15e24a066c824c7d52e7aaec"
+  },
+  "Coding.Infrastructure/AiAssistant/AiProviderOptions.cs": {
+    "mtime": 1797105413.3673766,
+    "seen": 1797187573.0174599,
+    "ast_hash": "24bcaa0963cd7a2a890661bd7b6a3fa1",
+    "semantic_hash": "24bcaa0963cd7a2a890661bd7b6a3fa1"
+  },
+  "Coding.Infrastructure/AiAssistant/MentorService.cs": {
+    "mtime": 1787458976.1558878,
+    "seen": 1797187573.017489,
+    "ast_hash": "b729ee1d951613ff29b14f7f4f47671d",
+    "semantic_hash": "b729ee1d951613ff29b14f7f4f47671d"
+  },
+  "Coding.Infrastructure/AiAssistant/OpenAiCompatibleProvider.cs": {
+    "mtime": 1787475040.6459217,
+    "seen": 1797187573.017519,
+    "ast_hash": "4731784b18f89f37d6e41ae9e0081de3",
+    "semantic_hash": "4731784b18f89f37d6e41ae9e0081de3"
+  },
+  "Coding.Infrastructure/AiAssistant/ProjectPlannerService.cs": {
+    "mtime": 1787459984.0524926,
+    "seen": 1797187573.017548,
+    "ast_hash": "38e6f8a3973ae687d15db0fc8a7f50fc",
+    "semantic_hash": "38e6f8a3973ae687d15db0fc8a7f50fc"
+  },
+  "Coding.Infrastructure/AiUiGenerator/AiUiGeneratorPolicy.cs": {
+    "mtime": 1787468630.0189893,
+    "seen": 1797187573.017578,
+    "ast_hash": "1dfd1ab78da310d3d95dba70e95b9d5d",
+    "semantic_hash": "1dfd1ab78da310d3d95dba70e95b9d5d"
+  },
+  "Coding.Infrastructure/AiUiGenerator/AiUiGeneratorService.cs": {
+    "mtime": 1787474918.6774218,
+    "seen": 1797187573.0176058,
+    "ast_hash": "aa59a57afa327d0ed708c55aa602575e",
+    "semantic_hash": "aa59a57afa327d0ed708c55aa602575e"
+  },
+  "Coding.Infrastructure/Analytics/AnalyticsHandlers.cs": {
+    "mtime": 1787618863.7726567,
+    "seen": 1797187573.017636,
+    "ast_hash": "2465117c8b274e7229daf5f597595f70",
+    "semantic_hash": "2465117c8b274e7229daf5f597595f70"
+  },
+  "Coding.Infrastructure/Authentication/AccountEmailTemplates.cs": {
+    "mtime": 1786742132.9185085,
+    "seen": 1797187573.017666,
+    "ast_hash": "e65908fbc6b7556be96445cff2caca60",
+    "semantic_hash": "e65908fbc6b7556be96445cff2caca60"
+  },
+  "Coding.Infrastructure/Authentication/AuthenticationService.cs": {
+    "mtime": 1788157364.4690883,
+    "seen": 1797187573.017696,
+    "ast_hash": "b9a08aa147474d6ec55d6c1d4a409640",
+    "semantic_hash": "b9a08aa147474d6ec55d6c1d4a409640"
+  },
+  "Coding.Infrastructure/Authentication/BrevoEmailSender.cs": {
+    "mtime": 1796583512.6441255,
+    "seen": 1797187573.017725,
+    "ast_hash": "34ecf38abd9a5b3bb2e00d1028b565bd",
+    "semantic_hash": "34ecf38abd9a5b3bb2e00d1028b565bd"
+  },
+  "Coding.Infrastructure/Authentication/BrevoSettings.cs": {
+    "mtime": 1796583512.643557,
+    "seen": 1797187573.0177531,
+    "ast_hash": "1a9734cc81fe2053b202d68d415458c5",
+    "semantic_hash": "1a9734cc81fe2053b202d68d415458c5"
+  },
+  "Coding.Infrastructure/Authentication/EmailProviderSettings.cs": {
+    "mtime": 1796583512.644266,
+    "seen": 1797187573.017781,
+    "ast_hash": "5a9c18f26392a6a97620bcb32afe425d",
+    "semantic_hash": "5a9c18f26392a6a97620bcb32afe425d"
+  },
+  "Coding.Infrastructure/Authentication/GetCurrentAuthenticatedUserHandler.cs": {
+    "mtime": 1787855126.5076115,
+    "seen": 1797187573.017809,
+    "ast_hash": "3805561aacd362b017952b6ad1e14769",
+    "semantic_hash": "3805561aacd362b017952b6ad1e14769"
+  },
+  "Coding.Infrastructure/Authentication/IdentityPasswordService.cs": {
+    "mtime": 1784631838.1286426,
+    "seen": 1797187573.017837,
+    "ast_hash": "4d36b91490389dc9d647931716855616",
+    "semantic_hash": "4d36b91490389dc9d647931716855616"
+  },
+  "Coding.Infrastructure/Authentication/LoggingEmailSender.cs": {
+    "mtime": 1786976848.4346957,
+    "seen": 1797187573.0178628,
+    "ast_hash": "a00d4f1a547b7916d2c1962e57072756",
+    "semantic_hash": "a00d4f1a547b7916d2c1962e57072756"
+  },
+  "Coding.Infrastructure/Authentication/ResendEmailSender.cs": {
+    "mtime": 1787576852.3691244,
+    "seen": 1797187573.01789,
+    "ast_hash": "76e67b236f601d595039f19e47c4fa35",
+    "semantic_hash": "76e67b236f601d595039f19e47c4fa35"
+  },
+  "Coding.Infrastructure/Authentication/ResendSettings.cs": {
+    "mtime": 1787576852.368805,
+    "seen": 1797187573.017935,
+    "ast_hash": "b4beb3c1720681a960529b3865a1895f",
+    "semantic_hash": "b4beb3c1720681a960529b3865a1895f"
+  },
+  "Coding.Infrastructure/Authentication/RoleService.cs": {
+    "mtime": 1784618574.8579748,
+    "seen": 1797187573.017973,
+    "ast_hash": "f6d1b9c2ada6e88d09b7211b92e5e610",
+    "semantic_hash": "f6d1b9c2ada6e88d09b7211b92e5e610"
+  },
+  "Coding.Infrastructure/Authentication/SmtpEmailSender.cs": {
+    "mtime": 1787459241.9608667,
+    "seen": 1797187573.0180008,
+    "ast_hash": "b187c7f1acc56b488c53c15299945bf3",
+    "semantic_hash": "b187c7f1acc56b488c53c15299945bf3"
+  },
+  "Coding.Infrastructure/Authentication/SmtpSettings.cs": {
+    "mtime": 1786741655.3093567,
+    "seen": 1797187573.018032,
+    "ast_hash": "6c3c5b0f720ba78ac85962b16e7fdd8c",
+    "semantic_hash": "6c3c5b0f720ba78ac85962b16e7fdd8c"
+  },
+  "Coding.Infrastructure/Authentication/SmtpSettingsValidator.cs": {
+    "mtime": 1786708496.45911,
+    "seen": 1797187573.018075,
+    "ast_hash": "e288a367f928821fb11f1240ccad05c9",
+    "semantic_hash": "e288a367f928821fb11f1240ccad05c9"
+  },
+  "Coding.Infrastructure/Authentication/SystemRoles.cs": {
+    "mtime": 1787265508.3804705,
+    "seen": 1797187573.018118,
+    "ast_hash": "f685fc02a6207094d1a06425066d1a96",
+    "semantic_hash": "f685fc02a6207094d1a06425066d1a96"
+  },
+  "Coding.Infrastructure/AutonomousTesting/AutonomousTestAgentService.cs": {
+    "mtime": 1787474821.7917833,
+    "seen": 1797187573.018152,
+    "ast_hash": "ed1f909e103576fab749ed46d0de250c",
+    "semantic_hash": "ed1f909e103576fab749ed46d0de250c"
+  },
+  "Coding.Infrastructure/AutonomousTesting/AutonomousTestPolicy.cs": {
+    "mtime": 1787466862.849543,
+    "seen": 1797187573.018184,
+    "ast_hash": "741056bf94b09e855b5882d08746a8f8",
+    "semantic_hash": "741056bf94b09e855b5882d08746a8f8"
+  },
+  "Coding.Infrastructure/Billing/StripeBillingService.cs": {
+    "mtime": 1787584441.8602214,
+    "seen": 1797187573.018215,
+    "ast_hash": "624ff810c51e1983c4fafee2964c2045",
+    "semantic_hash": "624ff810c51e1983c4fafee2964c2045"
+  },
+  "Coding.Infrastructure/Billing/StripeBillingSettings.cs": {
+    "mtime": 1787580236.5392616,
+    "seen": 1797187573.0182478,
+    "ast_hash": "f4ae1f82c5e4d8013c81bfe947e32587",
+    "semantic_hash": "f4ae1f82c5e4d8013c81bfe947e32587"
+  },
+  "Coding.Infrastructure/Caching/MemoryCacheService.cs": {
+    "mtime": 1785085193.8602412,
+    "seen": 1797187573.0182788,
+    "ast_hash": "7c60eaa35e2f66fff9a1899509e5fc0f",
+    "semantic_hash": "7c60eaa35e2f66fff9a1899509e5fc0f"
+  },
+  "Coding.Infrastructure/Caching/RedisConnectionString.cs": {
+    "mtime": 1787427293.3541555,
+    "seen": 1797187573.018311,
+    "ast_hash": "a2cb946decc918108837d0947aafdb1f",
+    "semantic_hash": "a2cb946decc918108837d0947aafdb1f"
+  },
+  "Coding.Infrastructure/Chat/ChatHandlers.cs": {
+    "mtime": 1787425967.5408206,
+    "seen": 1797187573.018338,
+    "ast_hash": "47c40ff3ce5da14ddfbaf3d270d520b8",
+    "semantic_hash": "47c40ff3ce5da14ddfbaf3d270d520b8"
+  },
+  "Coding.Infrastructure/Coding.Infrastructure.csproj": {
+    "mtime": 1787580236.5327532,
+    "seen": 1797187573.018373,
+    "ast_hash": "bf634db87622c3a27228fc7c470c1206",
+    "semantic_hash": "bf634db87622c3a27228fc7c470c1206"
+  },
+  "Coding.Infrastructure/Collaboration/CollaborativeContentMaterializer.cs": {
+    "mtime": 1787428903.11085,
+    "seen": 1797187573.0184078,
+    "ast_hash": "1bb394cded6db601bce3dfc2fdc91ab6",
+    "semantic_hash": "1bb394cded6db601bce3dfc2fdc91ab6"
+  },
+  "Coding.Infrastructure/Collaboration/CollaborativeDocumentStore.cs": {
+    "mtime": 1786976848.4365585,
+    "seen": 1797187573.018446,
+    "ast_hash": "559ea47214090b963787d66a5ff9a831",
+    "semantic_hash": "559ea47214090b963787d66a5ff9a831"
+  },
+  "Coding.Infrastructure/Dashboard/DashboardHandler.cs": {
+    "mtime": 1787291055.7647207,
+    "seen": 1797187573.018473,
+    "ast_hash": "cc6f614c83742d5ced1eea47e56ca01a",
+    "semantic_hash": "cc6f614c83742d5ced1eea47e56ca01a"
+  },
+  "Coding.Infrastructure/Data/AchievementConfiguration.cs": {
+    "mtime": 1787435163.154716,
+    "seen": 1797187573.018501,
+    "ast_hash": "61906d6d303c8497f228d08f7b8cdd4a",
+    "semantic_hash": "61906d6d303c8497f228d08f7b8cdd4a"
+  },
+  "Coding.Infrastructure/Data/AiAgentConfiguration.cs": {
+    "mtime": 1785519023.4594073,
+    "seen": 1797187573.018547,
+    "ast_hash": "a042dac60b5980c30b0b54d94603e31b",
+    "semantic_hash": "a042dac60b5980c30b0b54d94603e31b"
+  },
+  "Coding.Infrastructure/Data/AiAssistantConfiguration.cs": {
+    "mtime": 1786976848.4369798,
+    "seen": 1797187573.018582,
+    "ast_hash": "e0b8dc4417286f4a22c08da3ae7f580e",
+    "semantic_hash": "e0b8dc4417286f4a22c08da3ae7f580e"
+  },
+  "Coding.Infrastructure/Data/AiUiGenerationConfiguration.cs": {
+    "mtime": 1787468164.8041348,
+    "seen": 1797187573.018616,
+    "ast_hash": "150c992610626d3adec2b87a03628022",
+    "semantic_hash": "150c992610626d3adec2b87a03628022"
+  },
+  "Coding.Infrastructure/Data/AppDbContext.cs": {
+    "mtime": 1788156757.5869539,
+    "seen": 1797187573.0186508,
+    "ast_hash": "07f5b3bbb90f76d4c6ad3e1c3c4deda0",
+    "semantic_hash": "07f5b3bbb90f76d4c6ad3e1c3c4deda0"
+  },
+  "Coding.Infrastructure/Data/AppDbContextFactory.cs": {
+    "mtime": 1784618099.7955384,
+    "seen": 1797187573.0186791,
+    "ast_hash": "d737aba094b3662aac8b366ac39f3a19",
+    "semantic_hash": "d737aba094b3662aac8b366ac39f3a19"
+  },
+  "Coding.Infrastructure/Data/AuthenticationConfiguration.cs": {
+    "mtime": 1788157292.7519152,
+    "seen": 1797187573.018708,
+    "ast_hash": "4ad4f5d1fb823426948e646765da4c29",
+    "semantic_hash": "4ad4f5d1fb823426948e646765da4c29"
+  },
+  "Coding.Infrastructure/Data/AutonomousTestConfiguration.cs": {
+    "mtime": 1787464785.152406,
+    "seen": 1797187573.0187361,
+    "ast_hash": "add0a165fa708f573407c370e22de81b",
+    "semantic_hash": "add0a165fa708f573407c370e22de81b"
+  },
+  "Coding.Infrastructure/Data/ChatNotificationConfiguration.cs": {
+    "mtime": 1787472625.977092,
+    "seen": 1797187573.018763,
+    "ast_hash": "b2b0b5fcbec5d2f144e1a78cda2787b5",
+    "semantic_hash": "b2b0b5fcbec5d2f144e1a78cda2787b5"
+  },
+  "Coding.Infrastructure/Data/CollaborativeDocumentConfiguration.cs": {
+    "mtime": 1785641565.21217,
+    "seen": 1797187573.018807,
+    "ast_hash": "1002dec77ed19356e28a443e04ce273e",
+    "semantic_hash": "1002dec77ed19356e28a443e04ce273e"
+  },
+  "Coding.Infrastructure/Data/DatabaseInitializer.cs": {
+    "mtime": 1787621878.5849304,
+    "seen": 1797187573.0188491,
+    "ast_hash": "1017a31553a104aef9d949aa736ae004",
+    "semantic_hash": "1017a31553a104aef9d949aa736ae004"
+  },
+  "Coding.Infrastructure/Data/DebuggingConfiguration.cs": {
+    "mtime": 1787462420.0972838,
+    "seen": 1797187573.01888,
+    "ast_hash": "714428a34b099561a380de2165c0ca81",
+    "semantic_hash": "714428a34b099561a380de2165c0ca81"
+  },
+  "Coding.Infrastructure/Data/DeveloperSocialConfiguration.cs": {
+    "mtime": 1787458339.8684995,
+    "seen": 1797187573.018923,
+    "ast_hash": "f5686dd04d1da310157210fec504d36a",
+    "semantic_hash": "f5686dd04d1da310157210fec504d36a"
+  },
+  "Coding.Infrastructure/Data/DevelopmentDataSeeder.cs": {
+    "mtime": 1787621862.6966012,
+    "seen": 1797187573.018964,
+    "ast_hash": "a9458ff2c3b9b3b448c3440b7c4e28f1",
+    "semantic_hash": "a9458ff2c3b9b3b448c3440b7c4e28f1"
+  },
+  "Coding.Infrastructure/Data/KanbanActivityConfiguration.cs": {
+    "mtime": 1787459108.7976532,
+    "seen": 1797187573.019008,
+    "ast_hash": "b4f65a93f939a6593b7c4a27715d30ea",
+    "semantic_hash": "b4f65a93f939a6593b7c4a27715d30ea"
+  },
+  "Coding.Infrastructure/Data/KnowledgeGraphConfiguration.cs": {
+    "mtime": 1787460981.1174293,
+    "seen": 1797187573.01905,
+    "ast_hash": "d36719daa780ed73d8838831762e57fa",
+    "semantic_hash": "d36719daa780ed73d8838831762e57fa"
+  },
+  "Coding.Infrastructure/Data/LiveRoomConfiguration.cs": {
+    "mtime": 1787473937.9134476,
+    "seen": 1797187573.019094,
+    "ast_hash": "bf8d7fe4d03e49d824123e60ecfaff54",
+    "semantic_hash": "bf8d7fe4d03e49d824123e60ecfaff54"
+  },
+  "Coding.Infrastructure/Data/MarketplaceConfiguration.cs": {
+    "mtime": 1787430298.9328427,
+    "seen": 1797187573.019134,
+    "ast_hash": "031a334c83b209f8ef56814556df7694",
+    "semantic_hash": "031a334c83b209f8ef56814556df7694"
+  },
+  "Coding.Infrastructure/Data/ModerationConfiguration.cs": {
+    "mtime": 1787470546.3061042,
+    "seen": 1797187573.019179,
+    "ast_hash": "c3fafa979c799cefef5dbb097fd1ca5e",
+    "semantic_hash": "c3fafa979c799cefef5dbb097fd1ca5e"
+  },
+  "Coding.Infrastructure/Data/ProgrammingLanguageConfiguration.cs": {
+    "mtime": 1786976848.4381316,
+    "seen": 1797187573.019223,
+    "ast_hash": "a74c6761ff271558fe1a3fee11406a8c",
+    "semantic_hash": "a74c6761ff271558fe1a3fee11406a8c"
+  },
+  "Coding.Infrastructure/Data/ProjectConfiguration.cs": {
+    "mtime": 1788156757.587813,
+    "seen": 1797187573.0192692,
+    "ast_hash": "8c142f2e8141629163af2a8b00c6b33a",
+    "semantic_hash": "8c142f2e8141629163af2a8b00c6b33a"
+  },
+  "Coding.Infrastructure/Data/ProjectDatabaseMigrationConfiguration.cs": {
+    "mtime": 1788156757.5872202,
+    "seen": 1797187573.0193112,
+    "ast_hash": "9fe093ee80d87c606eaec95a9d9b0230",
+    "semantic_hash": "9fe093ee80d87c606eaec95a9d9b0230"
+  },
+  "Coding.Infrastructure/Data/ProjectDeploymentConfiguration.cs": {
+    "mtime": 1787552448.2207627,
+    "seen": 1797187573.019339,
+    "ast_hash": "6dff10609e15151731d6991fc943533b",
+    "semantic_hash": "6dff10609e15151731d6991fc943533b"
+  },
+  "Coding.Infrastructure/Data/ProjectPlannerConfiguration.cs": {
+    "mtime": 1787473937.9146564,
+    "seen": 1797187573.019376,
+    "ast_hash": "8c894fe0719c5a6209ca1b6188129086",
+    "semantic_hash": "8c894fe0719c5a6209ca1b6188129086"
+  },
+  "Coding.Infrastructure/Data/ProjectViewConfiguration.cs": {
+    "mtime": 1787473107.741366,
+    "seen": 1797187573.019444,
+    "ast_hash": "3d8caec5eceff1952997d7b36325c6ca",
+    "semantic_hash": "3d8caec5eceff1952997d7b36325c6ca"
+  },
+  "Coding.Infrastructure/Data/PullRequestConfiguration.cs": {
+    "mtime": 1787427542.67025,
+    "seen": 1797187573.019485,
+    "ast_hash": "1747e715bbe1d0c1715d5a15638cc973",
+    "semantic_hash": "1747e715bbe1d0c1715d5a15638cc973"
+  },
+  "Coding.Infrastructure/Data/SavedProjectConfiguration.cs": {
+    "mtime": 1787472324.5280683,
+    "seen": 1797187573.019522,
+    "ast_hash": "f25ac14da2dffb53430dcc07abbc0d17",
+    "semantic_hash": "f25ac14da2dffb53430dcc07abbc0d17"
+  },
+  "Coding.Infrastructure/Data/ScreenshotCodeGenerationConfiguration.cs": {
+    "mtime": 1787467400.4025052,
+    "seen": 1797187573.0195599,
+    "ast_hash": "2ddf1d37534cc190dd4acdac880d934b",
+    "semantic_hash": "2ddf1d37534cc190dd4acdac880d934b"
+  },
+  "Coding.Infrastructure/Data/SearchAnalyticsConfiguration.cs": {
+    "mtime": 1786976848.439044,
+    "seen": 1797187573.0195892,
+    "ast_hash": "1c0828ea735ed35994f1bafc0882136a",
+    "semantic_hash": "1c0828ea735ed35994f1bafc0882136a"
+  },
+  "Coding.Infrastructure/Data/SocialFeedConfiguration.cs": {
+    "mtime": 1787424160.4747074,
+    "seen": 1797187573.019628,
+    "ast_hash": "2d33be7e2999eca4e509df8518700d6e",
+    "semantic_hash": "2d33be7e2999eca4e509df8518700d6e"
+  },
+  "Coding.Infrastructure/Data/WorkspaceNodeConfiguration.cs": {
+    "mtime": 1787473958.2365568,
+    "seen": 1797187573.019676,
+    "ast_hash": "80b33a25f957ea0c32fe2d1730a3f6f8",
+    "semantic_hash": "80b33a25f957ea0c32fe2d1730a3f6f8"
+  },
+  "Coding.Infrastructure/DatabaseMetadata/DatabaseMetadataHandler.cs": {
+    "mtime": 1788156807.4099379,
+    "seen": 1797187573.019711,
+    "ast_hash": "192180bc6bfa4d3432b86a1582698c20",
+    "semantic_hash": "192180bc6bfa4d3432b86a1582698c20"
+  },
+  "Coding.Infrastructure/DatabaseMetadata/DatabaseMigrationHandlers.cs": {
+    "mtime": 1788156807.4104896,
+    "seen": 1797187573.0197482,
+    "ast_hash": "3072af68434e50e735b1c82de597fe35",
+    "semantic_hash": "3072af68434e50e735b1c82de597fe35"
+  },
+  "Coding.Infrastructure/DatabaseMetadata/EfCoreDatabaseMetadataProvider.cs": {
+    "mtime": 1786361416.6284573,
+    "seen": 1797187573.019784,
+    "ast_hash": "aee076299934a4787cfddcec5887d637",
+    "semantic_hash": "aee076299934a4787cfddcec5887d637"
+  },
+  "Coding.Infrastructure/Debugging/DebuggingCorrelationPolicy.cs": {
+    "mtime": 1787462524.2273946,
+    "seen": 1797187573.019813,
+    "ast_hash": "12724a951b3e8ce0ed118914ef914c38",
+    "semantic_hash": "12724a951b3e8ce0ed118914ef914c38"
+  },
+  "Coding.Infrastructure/Debugging/DebuggingTimelineService.cs": {
+    "mtime": 1787474821.7931526,
+    "seen": 1797187573.019839,
+    "ast_hash": "bd20fba2a79179224caf6e4ec018a191",
+    "semantic_hash": "bd20fba2a79179224caf6e4ec018a191"
+  },
+  "Coding.Infrastructure/Demo/DemoDataSeeder.cs": {
+    "mtime": 1787426097.3411522,
+    "seen": 1797187573.0198662,
+    "ast_hash": "6b31e66cc84482745a1ed0f602429978",
+    "semantic_hash": "6b31e66cc84482745a1ed0f602429978"
+  },
+  "Coding.Infrastructure/Demo/DemoEnvironmentService.cs": {
+    "mtime": 1785317815.6254516,
+    "seen": 1797187573.019893,
+    "ast_hash": "cfd5a0303a89de33b6acbf76419dc1f1",
+    "semantic_hash": "cfd5a0303a89de33b6acbf76419dc1f1"
+  },
+  "Coding.Infrastructure/Demo/DemoModeOptions.cs": {
+    "mtime": 1785317664.9430182,
+    "seen": 1797187573.0199192,
+    "ast_hash": "217fed2672c065493521c88b8e5478b6",
+    "semantic_hash": "217fed2672c065493521c88b8e5478b6"
+  },
+  "Coding.Infrastructure/DependencyInjection.cs": {
+    "mtime": 1796583570.0368786,
+    "seen": 1797187573.019945,
+    "ast_hash": "621d61b63ed86e6679267e441dae0612",
+    "semantic_hash": "621d61b63ed86e6679267e441dae0612"
+  },
+  "Coding.Infrastructure/Deployments/ProjectDeploymentService.cs": {
+    "mtime": 1787586424.3518353,
+    "seen": 1797187573.019969,
+    "ast_hash": "1caba3bc0a295a01b1886e8c263e6d1e",
+    "semantic_hash": "1caba3bc0a295a01b1886e8c263e6d1e"
+  },
+  "Coding.Infrastructure/FileExplorer/FileExplorerHandlers.cs": {
+    "mtime": 1787429567.8519132,
+    "seen": 1797187573.019996,
+    "ast_hash": "59c4b8667aa67e6cc6eab26c4134261a",
+    "semantic_hash": "59c4b8667aa67e6cc6eab26c4134261a"
+  },
+  "Coding.Infrastructure/Kanban/KanbanHandlers.cs": {
+    "mtime": 1787426618.8788478,
+    "seen": 1797187573.020022,
+    "ast_hash": "a35382779b52fc36aa9c1e763288188e",
+    "semantic_hash": "a35382779b52fc36aa9c1e763288188e"
+  },
+  "Coding.Infrastructure/Kanban/TaskDeadlineMonitorService.cs": {
+    "mtime": 1787140144.1344392,
+    "seen": 1797187573.0200489,
+    "ast_hash": "b007bf0ee21894f45f537b08ccff0e02",
+    "semantic_hash": "b007bf0ee21894f45f537b08ccff0e02"
+  },
+  "Coding.Infrastructure/KnowledgeGraph/KnowledgeGraphExtractor.cs": {
+    "mtime": 1787460729.8450005,
+    "seen": 1797187573.020076,
+    "ast_hash": "d4acd1b6a9aff28a497508ecc3dd9aa8",
+    "semantic_hash": "d4acd1b6a9aff28a497508ecc3dd9aa8"
+  },
+  "Coding.Infrastructure/KnowledgeGraph/KnowledgeGraphService.cs": {
+    "mtime": 1787461042.7585416,
+    "seen": 1797187573.020104,
+    "ast_hash": "7e11d0664f5235a86e507421da2997d4",
+    "semantic_hash": "7e11d0664f5235a86e507421da2997d4"
+  },
+  "Coding.Infrastructure/LiveRooms/LiveRoomHandlers.cs": {
+    "mtime": 1787469814.197094,
+    "seen": 1797187573.0201302,
+    "ast_hash": "1bd3d2966fcc0c21cce138d24677758e",
+    "semantic_hash": "1bd3d2966fcc0c21cce138d24677758e"
+  },
+  "Coding.Infrastructure/Marketplace/MarketplaceHandlers.cs": {
+    "mtime": 1787430270.1871953,
+    "seen": 1797187573.020156,
+    "ast_hash": "5aca876b4a61f8d38e539f63955bcdd7",
+    "semantic_hash": "5aca876b4a61f8d38e539f63955bcdd7"
+  },
+  "Coding.Infrastructure/Marketplace/MarketplaceManifestValidator.cs": {
+    "mtime": 1787430186.1855586,
+    "seen": 1797187573.020183,
+    "ast_hash": "732fdadf98239c43c0f2b9fa4ffda275",
+    "semantic_hash": "732fdadf98239c43c0f2b9fa4ffda275"
+  },
+  "Coding.Infrastructure/Migrations/20260721055907_InitialCreate.Designer.cs": {
+    "mtime": 1784613547.74796,
+    "seen": 1797187573.020211,
+    "ast_hash": "e533b06d61056751cc2292e87235c6b1",
+    "semantic_hash": "e533b06d61056751cc2292e87235c6b1"
+  },
+  "Coding.Infrastructure/Migrations/20260721055907_InitialCreate.cs": {
+    "mtime": 1784613547.7477539,
+    "seen": 1797187573.020262,
+    "ast_hash": "c023a5f38daf6c1ab68a4dbc26f61a1d",
+    "semantic_hash": "c023a5f38daf6c1ab68a4dbc26f61a1d"
+  },
+  "Coding.Infrastructure/Migrations/20260721071608_AddAuthentication.Designer.cs": {
+    "mtime": 1784618168.3349931,
+    "seen": 1797187573.020294,
+    "ast_hash": "fbed1515b67ed65a50f1e6d4fc77bb5a",
+    "semantic_hash": "fbed1515b67ed65a50f1e6d4fc77bb5a"
+  },
+  "Coding.Infrastructure/Migrations/20260721071608_AddAuthentication.cs": {
+    "mtime": 1784618168.3347046,
+    "seen": 1797187573.020324,
+    "ast_hash": "f808ce8f62aa89ed77e19d3439e48559",
+    "semantic_hash": "f808ce8f62aa89ed77e19d3439e48559"
+  },
+  "Coding.Infrastructure/Migrations/20260721071700_SeedAuthenticationRoles.Designer.cs": {
+    "mtime": 1784618220.3669,
+    "seen": 1797187573.0203679,
+    "ast_hash": "93cfc360ea1325c274f2f6769f549554",
+    "semantic_hash": "93cfc360ea1325c274f2f6769f549554"
+  },
+  "Coding.Infrastructure/Migrations/20260721071700_SeedAuthenticationRoles.cs": {
+    "mtime": 1784618220.366479,
+    "seen": 1797187573.020434,
+    "ast_hash": "c0658fb17ab862b5174953b63537826e",
+    "semantic_hash": "c0658fb17ab862b5174953b63537826e"
+  },
+  "Coding.Infrastructure/Migrations/20260721105340_AddProjectManagement.Designer.cs": {
+    "mtime": 1784631220.5613868,
+    "seen": 1797187573.020468,
+    "ast_hash": "45a9f94eaa4dd74b582958726de0322b",
+    "semantic_hash": "45a9f94eaa4dd74b582958726de0322b"
+  },
+  "Coding.Infrastructure/Migrations/20260721105340_AddProjectManagement.cs": {
+    "mtime": 1784650995.722213,
+    "seen": 1797187573.0205,
+    "ast_hash": "5ce0dc59bfd509dd9cc30a8b8c1ff511",
+    "semantic_hash": "5ce0dc59bfd509dd9cc30a8b8c1ff511"
+  },
+  "Coding.Infrastructure/Migrations/20260721161612_AddUnifiedFileExplorer.Designer.cs": {
+    "mtime": 1784650572.2698932,
+    "seen": 1797187573.020532,
+    "ast_hash": "4ffa7e607bd0b0e388be7f3f789a3623",
+    "semantic_hash": "4ffa7e607bd0b0e388be7f3f789a3623"
+  },
+  "Coding.Infrastructure/Migrations/20260721161612_AddUnifiedFileExplorer.cs": {
+    "mtime": 1784650613.4888883,
+    "seen": 1797187573.020564,
+    "ast_hash": "c22e4596e682b15ad93e34255160d24c",
+    "semantic_hash": "c22e4596e682b15ad93e34255160d24c"
+  },
+  "Coding.Infrastructure/Migrations/20260722052218_AddFileContentConcurrency.Designer.cs": {
+    "mtime": 1784697738.8706307,
+    "seen": 1797187573.0205948,
+    "ast_hash": "1107b4d1f94d740f0bea207fcabef2e1",
+    "semantic_hash": "1107b4d1f94d740f0bea207fcabef2e1"
+  },
+  "Coding.Infrastructure/Migrations/20260722052218_AddFileContentConcurrency.cs": {
+    "mtime": 1784697853.5654578,
+    "seen": 1797187573.0206249,
+    "ast_hash": "ac7c3638b003ca5de2d73e1f47f82b87",
+    "semantic_hash": "ac7c3638b003ca5de2d73e1f47f82b87"
+  },
+  "Coding.Infrastructure/Migrations/20260724090950_AddChatNotifications.Designer.cs": {
+    "mtime": 1784884190.548428,
+    "seen": 1797187573.020658,
+    "ast_hash": "c0a803b0a775f927c2cd5279de54690e",
+    "semantic_hash": "c0a803b0a775f927c2cd5279de54690e"
+  },
+  "Coding.Infrastructure/Migrations/20260724090950_AddChatNotifications.cs": {
+    "mtime": 1784884221.0126736,
+    "seen": 1797187573.020708,
+    "ast_hash": "12939252977d763914be50a02f914661",
+    "semantic_hash": "12939252977d763914be50a02f914661"
+  },
+  "Coding.Infrastructure/Migrations/20260724100457_AddKanbanAndActivityLogs.Designer.cs": {
+    "mtime": 1784887497.9902792,
+    "seen": 1797187573.020739,
+    "ast_hash": "4450010bcc734675b2bdaa56477c8e7d",
+    "semantic_hash": "4450010bcc734675b2bdaa56477c8e7d"
+  },
+  "Coding.Infrastructure/Migrations/20260724100457_AddKanbanAndActivityLogs.cs": {
+    "mtime": 1784887497.9900014,
+    "seen": 1797187573.0207648,
+    "ast_hash": "549ab0463038fa5129d3eb6ce1059d1c",
+    "semantic_hash": "549ab0463038fa5129d3eb6ce1059d1c"
+  },
+  "Coding.Infrastructure/Migrations/20260724105033_AddAiAssistant.Designer.cs": {
+    "mtime": 1784890233.9847114,
+    "seen": 1797187573.020798,
+    "ast_hash": "1eef51efc5b5a18d1344406f199d6528",
+    "semantic_hash": "1eef51efc5b5a18d1344406f199d6528"
+  },
+  "Coding.Infrastructure/Migrations/20260724105033_AddAiAssistant.cs": {
+    "mtime": 1784890233.9844024,
+    "seen": 1797187573.0208378,
+    "ast_hash": "0e1858a9a59a273c10d20514540d3678",
+    "semantic_hash": "0e1858a9a59a273c10d20514540d3678"
+  },
+  "Coding.Infrastructure/Migrations/20260724175321_GlobalSearchAnalytics.Designer.cs": {
+    "mtime": 1784915601.6310666,
+    "seen": 1797187573.020868,
+    "ast_hash": "93a71c94d127f89483b0c1baa997f059",
+    "semantic_hash": "93a71c94d127f89483b0c1baa997f059"
+  },
+  "Coding.Infrastructure/Migrations/20260724175321_GlobalSearchAnalytics.cs": {
+    "mtime": 1784915643.965717,
+    "seen": 1797187573.0209012,
+    "ast_hash": "e72504cd89b6b092a927c26dd9e6aea7",
+    "semantic_hash": "e72504cd89b6b092a927c26dd9e6aea7"
+  },
+  "Coding.Infrastructure/Migrations/20260725025928_AdminPanelUserSettings.Designer.cs": {
+    "mtime": 1784948368.4675725,
+    "seen": 1797187573.0209558,
+    "ast_hash": "f6f86b62ee40a15e2c47d5431b66b399",
+    "semantic_hash": "f6f86b62ee40a15e2c47d5431b66b399"
+  },
+  "Coding.Infrastructure/Migrations/20260725025928_AdminPanelUserSettings.cs": {
+    "mtime": 1784948368.4670985,
+    "seen": 1797187573.020996,
+    "ast_hash": "2e0d0be84701fba8c55d2d241c331992",
+    "semantic_hash": "2e0d0be84701fba8c55d2d241c331992"
+  },
+  "Coding.Infrastructure/Migrations/20260731173350_AddAiAgent.Designer.cs": {
+    "mtime": 1785519230.4457939,
+    "seen": 1797187573.021038,
+    "ast_hash": "3068a30322a8823a03f926dff6faf502",
+    "semantic_hash": "3068a30322a8823a03f926dff6faf502"
+  },
+  "Coding.Infrastructure/Migrations/20260731173350_AddAiAgent.cs": {
+    "mtime": 1785519230.4455507,
+    "seen": 1797187573.021079,
+    "ast_hash": "23b6bbdb656be72332f4eb71362d2ee2",
+    "semantic_hash": "23b6bbdb656be72332f4eb71362d2ee2"
+  },
+  "Coding.Infrastructure/Migrations/20260802033853_AddCollaborativeDocuments.Designer.cs": {
+    "mtime": 1785641933.1180737,
+    "seen": 1797187573.021125,
+    "ast_hash": "cdb5ce256f2c5cba4efe7aaa1f905d4c",
+    "semantic_hash": "cdb5ce256f2c5cba4efe7aaa1f905d4c"
+  },
+  "Coding.Infrastructure/Migrations/20260802033853_AddCollaborativeDocuments.cs": {
+    "mtime": 1785641933.1177745,
+    "seen": 1797187573.0211651,
+    "ast_hash": "c94a0d3ea9e6bd61d4cc56ac01ead097",
+    "semantic_hash": "c94a0d3ea9e6bd61d4cc56ac01ead097"
+  },
+  "Coding.Infrastructure/Migrations/20260810010000_AddPublicUserIdsAndImproveDirectMessaging.cs": {
+    "mtime": 1786369159.3910284,
+    "seen": 1797187573.021215,
+    "ast_hash": "a8eacf9f633abc0fd60124ee6b421b17",
+    "semantic_hash": "a8eacf9f633abc0fd60124ee6b421b17"
+  },
+  "Coding.Infrastructure/Migrations/20260815010000_AnonymizeSoftDeletedUsers.cs": {
+    "mtime": 1786741151.6734543,
+    "seen": 1797187573.021257,
+    "ast_hash": "de629f515660fc3ee7fe454d7733a70b",
+    "semantic_hash": "de629f515660fc3ee7fe454d7733a70b"
+  },
+  "Coding.Infrastructure/Migrations/20260815012000_BackfillLegacyEmailVerification.cs": {
+    "mtime": 1786742505.0339017,
+    "seen": 1797187573.021317,
+    "ast_hash": "20459cefafd72b0c29ff012fe6bd03e0",
+    "semantic_hash": "20459cefafd72b0c29ff012fe6bd03e0"
+  },
+  "Coding.Infrastructure/Migrations/20260815013000_HideDeletedUserDirectConversations.cs": {
+    "mtime": 1786742692.9309251,
+    "seen": 1797187573.021364,
+    "ast_hash": "4ee4e1fe18074a1e8a30cdf0263fb896",
+    "semantic_hash": "4ee4e1fe18074a1e8a30cdf0263fb896"
+  },
+  "Coding.Infrastructure/Migrations/20260816104202_AlignSoftDeleteQueryFilters.Designer.cs": {
+    "mtime": 1786976848.4408777,
+    "seen": 1797187573.021409,
+    "ast_hash": "b49e494ddb893e20c4aee495712a819a",
+    "semantic_hash": "b49e494ddb893e20c4aee495712a819a"
+  },
+  "Coding.Infrastructure/Migrations/20260816104202_AlignSoftDeleteQueryFilters.cs": {
+    "mtime": 1786976848.4411244,
+    "seen": 1797187573.021438,
+    "ast_hash": "e7395f13123920fa97a8ea9f213ec537",
+    "semantic_hash": "e7395f13123920fa97a8ea9f213ec537"
+  },
+  "Coding.Infrastructure/Migrations/20260816125516_AddProgrammingLanguageCatalog.Designer.cs": {
+    "mtime": 1786976848.4417837,
+    "seen": 1797187573.021475,
+    "ast_hash": "761758c37d99b860625befa5ffdbfd9e",
+    "semantic_hash": "761758c37d99b860625befa5ffdbfd9e"
+  },
+  "Coding.Infrastructure/Migrations/20260816125516_AddProgrammingLanguageCatalog.cs": {
+    "mtime": 1786976848.4420326,
+    "seen": 1797187573.021517,
+    "ast_hash": "4561fe4997e6b47f1c8b500ca41c1374",
+    "semantic_hash": "4561fe4997e6b47f1c8b500ca41c1374"
+  },
+  "Coding.Infrastructure/Migrations/20260816174052_AddChatAttachmentsAndMessageEditing.Designer.cs": {
+    "mtime": 1786976848.4426858,
+    "seen": 1797187573.021554,
+    "ast_hash": "16f9a3adaff796aa17201742da3848e8",
+    "semantic_hash": "16f9a3adaff796aa17201742da3848e8"
+  },
+  "Coding.Infrastructure/Migrations/20260816174052_AddChatAttachmentsAndMessageEditing.cs": {
+    "mtime": 1786976848.4430337,
+    "seen": 1797187573.021596,
+    "ast_hash": "cfff5a6f620e4dd2423870db87d3b05c",
+    "semantic_hash": "cfff5a6f620e4dd2423870db87d3b05c"
+  },
+  "Coding.Infrastructure/Migrations/20260820224237_AddTimedUserBanLifecycle.Designer.cs": {
+    "mtime": 1787265757.816509,
+    "seen": 1797187573.021634,
+    "ast_hash": "2c180efa02d39b30d9566e92ead77e72",
+    "semantic_hash": "2c180efa02d39b30d9566e92ead77e72"
+  },
+  "Coding.Infrastructure/Migrations/20260820224237_AddTimedUserBanLifecycle.cs": {
+    "mtime": 1787265769.8466682,
+    "seen": 1797187573.021666,
+    "ast_hash": "4a1684c24d2f162161ef337a404bb906",
+    "semantic_hash": "4a1684c24d2f162161ef337a404bb906"
+  },
+  "Coding.Infrastructure/Migrations/20260821180025_AddDeveloperProfilesAndFollows.Designer.cs": {
+    "mtime": 1787335225.151675,
+    "seen": 1797187573.021703,
+    "ast_hash": "991c42619351c097698c09e501225698",
+    "semantic_hash": "991c42619351c097698c09e501225698"
+  },
+  "Coding.Infrastructure/Migrations/20260821180025_AddDeveloperProfilesAndFollows.cs": {
+    "mtime": 1787335225.1514294,
+    "seen": 1797187573.02174,
+    "ast_hash": "662c5808f1d18be740e02889d59175b6",
+    "semantic_hash": "662c5808f1d18be740e02889d59175b6"
+  },
+  "Coding.Infrastructure/Migrations/20260821182430_AddProjectDatabaseBlueprint.Designer.cs": {
+    "mtime": 1787336670.5238414,
+    "seen": 1797187573.021776,
+    "ast_hash": "d63f7a5c50d285b3ca74c1149a94e326",
+    "semantic_hash": "d63f7a5c50d285b3ca74c1149a94e326"
+  },
+  "Coding.Infrastructure/Migrations/20260821182430_AddProjectDatabaseBlueprint.cs": {
+    "mtime": 1787336670.5234249,
+    "seen": 1797187573.021811,
+    "ast_hash": "982798a7ce541e04aa016be719f5d8fd",
+    "semantic_hash": "982798a7ce541e04aa016be719f5d8fd"
+  },
+  "Coding.Infrastructure/Migrations/20260822184600_AddSocialFeed.Designer.cs": {
+    "mtime": 1787424360.3257897,
+    "seen": 1797187573.021846,
+    "ast_hash": "85275125825a8b47002156149396874a",
+    "semantic_hash": "85275125825a8b47002156149396874a"
+  },
+  "Coding.Infrastructure/Migrations/20260822184600_AddSocialFeed.cs": {
+    "mtime": 1787424360.3250935,
+    "seen": 1797187573.021872,
+    "ast_hash": "9d5c45ac29f14999a941444d00416ae5",
+    "semantic_hash": "9d5c45ac29f14999a941444d00416ae5"
+  },
+  "Coding.Infrastructure/Migrations/20260822190721_AddUserBlocking.Designer.cs": {
+    "mtime": 1787425641.7528632,
+    "seen": 1797187573.021898,
+    "ast_hash": "48e9325398646995c5a868b74c3dc691",
+    "semantic_hash": "48e9325398646995c5a868b74c3dc691"
+  },
+  "Coding.Infrastructure/Migrations/20260822190721_AddUserBlocking.cs": {
+    "mtime": 1787425641.7524638,
+    "seen": 1797187573.021924,
+    "ast_hash": "ecfb36c7ee195cc0fbf84eb1d5a6ee22",
+    "semantic_hash": "ecfb36c7ee195cc0fbf84eb1d5a6ee22"
+  },
+  "Coding.Infrastructure/Migrations/20260822192446_AddProjectDeadlineLifecycle.Designer.cs": {
+    "mtime": 1787426686.8627694,
+    "seen": 1797187573.02195,
+    "ast_hash": "93fbaddfb24d9f6776c24ab3d0fc7a05",
+    "semantic_hash": "93fbaddfb24d9f6776c24ab3d0fc7a05"
+  },
+  "Coding.Infrastructure/Migrations/20260822192446_AddProjectDeadlineLifecycle.cs": {
+    "mtime": 1787426695.2125716,
+    "seen": 1797187573.021976,
+    "ast_hash": "f8b5ddb6bd8461029fb5a8e2d96286cc",
+    "semantic_hash": "f8b5ddb6bd8461029fb5a8e2d96286cc"
+  },
+  "Coding.Infrastructure/Migrations/20260822194332_AddPullRequestReviewEngine.Designer.cs": {
+    "mtime": 1787427812.491042,
+    "seen": 1797187573.022003,
+    "ast_hash": "993b3ae5241c6f7022c4130ed8fedbc3",
+    "semantic_hash": "993b3ae5241c6f7022c4130ed8fedbc3"
+  },
+  "Coding.Infrastructure/Migrations/20260822194332_AddPullRequestReviewEngine.cs": {
+    "mtime": 1787427812.4900033,
+    "seen": 1797187573.0220292,
+    "ast_hash": "b1f8a572cf6b352a4d419c0a975f00f3",
+    "semantic_hash": "b1f8a572cf6b352a4d419c0a975f00f3"
+  },
+  "Coding.Infrastructure/Migrations/20260822202453_AddMarketplaceCatalog.Designer.cs": {
+    "mtime": 1787430293.2559788,
+    "seen": 1797187573.022055,
+    "ast_hash": "9ad6f871d6e0a606230c1dd0e6bd6918",
+    "semantic_hash": "9ad6f871d6e0a606230c1dd0e6bd6918"
+  },
+  "Coding.Infrastructure/Migrations/20260822202453_AddMarketplaceCatalog.cs": {
+    "mtime": 1787430293.2556045,
+    "seen": 1797187573.0220811,
+    "ast_hash": "60a7fa06d5a50356883946e8dd7bfc60",
+    "semantic_hash": "60a7fa06d5a50356883946e8dd7bfc60"
+  },
+  "Coding.Infrastructure/Migrations/20260822202620_PreserveBinaryWorkspaceContent.Designer.cs": {
+    "mtime": 1787430380.7998793,
+    "seen": 1797187573.022107,
+    "ast_hash": "ea66fff444d0901f45491cbe53055f0d",
+    "semantic_hash": "ea66fff444d0901f45491cbe53055f0d"
+  },
+  "Coding.Infrastructure/Migrations/20260822202620_PreserveBinaryWorkspaceContent.cs": {
+    "mtime": 1787430421.596794,
+    "seen": 1797187573.022134,
+    "ast_hash": "e39d9a3c122214bda6abc2d78c118167",
+    "semantic_hash": "e39d9a3c122214bda6abc2d78c118167"
+  },
+  "Coding.Infrastructure/Migrations/20260822203511_AddLiveCodingRooms.Designer.cs": {
+    "mtime": 1787430911.1414142,
+    "seen": 1797187573.0221598,
+    "ast_hash": "0f3a8b4b906f86f092d30826cdbc167b",
+    "semantic_hash": "0f3a8b4b906f86f092d30826cdbc167b"
+  },
+  "Coding.Infrastructure/Migrations/20260822203511_AddLiveCodingRooms.cs": {
+    "mtime": 1787430911.140606,
+    "seen": 1797187573.022186,
+    "ast_hash": "c33f72731b0e81411d76ce3f371e7a3a",
+    "semantic_hash": "c33f72731b0e81411d76ce3f371e7a3a"
+  },
+  "Coding.Infrastructure/Migrations/20260822214725_AddVerifiedAchievements.Designer.cs": {
+    "mtime": 1787435245.8159044,
+    "seen": 1797187573.02223,
+    "ast_hash": "f71344a552e0aa50ecd3da5e2a63338d",
+    "semantic_hash": "f71344a552e0aa50ecd3da5e2a63338d"
+  },
+  "Coding.Infrastructure/Migrations/20260822214725_AddVerifiedAchievements.cs": {
+    "mtime": 1787435245.8099978,
+    "seen": 1797187573.02227,
+    "ast_hash": "86439004caaa4c2f44a620f9313656fa",
+    "semantic_hash": "86439004caaa4c2f44a620f9313656fa"
+  },
+  "Coding.Infrastructure/Migrations/20260823041719_AddMentorLearningEvidence.Designer.cs": {
+    "mtime": 1787458639.8471432,
+    "seen": 1797187573.0222971,
+    "ast_hash": "b5f13556d802128d984b0dd0c2abe182",
+    "semantic_hash": "b5f13556d802128d984b0dd0c2abe182"
+  },
+  "Coding.Infrastructure/Migrations/20260823041719_AddMentorLearningEvidence.cs": {
+    "mtime": 1787458639.8464665,
+    "seen": 1797187573.022325,
+    "ast_hash": "5cd2724a10b9bffc4fa67478b224fae3",
+    "semantic_hash": "5cd2724a10b9bffc4fa67478b224fae3"
+  },
+  "Coding.Infrastructure/Migrations/20260823042939_AddApprovedProjectPlanner.Designer.cs": {
+    "mtime": 1787459379.8158994,
+    "seen": 1797187573.02237,
+    "ast_hash": "d152f6608f665cb7726424bc160b10a9",
+    "semantic_hash": "d152f6608f665cb7726424bc160b10a9"
+  },
+  "Coding.Infrastructure/Migrations/20260823042939_AddApprovedProjectPlanner.cs": {
+    "mtime": 1787459379.8149738,
+    "seen": 1797187573.022411,
+    "ast_hash": "24da8dc7f86cdd5433844877b7043277",
+    "semantic_hash": "24da8dc7f86cdd5433844877b7043277"
+  },
+  "Coding.Infrastructure/Migrations/20260823045141_AddProjectKnowledgeGraph.Designer.cs": {
+    "mtime": 1787460701.745911,
+    "seen": 1797187573.022443,
+    "ast_hash": "ef9ee94e76ca74ee13513c6fce8d8e00",
+    "semantic_hash": "ef9ee94e76ca74ee13513c6fce8d8e00"
+  },
+  "Coding.Infrastructure/Migrations/20260823045141_AddProjectKnowledgeGraph.cs": {
+    "mtime": 1787460701.745452,
+    "seen": 1797187573.0224729,
+    "ast_hash": "037df09c3d3b431fbf13c8d45d3873d9",
+    "semantic_hash": "037df09c3d3b431fbf13c8d45d3873d9"
+  },
+  "Coding.Infrastructure/Migrations/20260823045644_EnforceSingleCurrentKnowledgeGraphSnapshot.Designer.cs": {
+    "mtime": 1787461004.7312984,
+    "seen": 1797187573.022503,
+    "ast_hash": "654b978087a51b05e15699c52f5f82d2",
+    "semantic_hash": "654b978087a51b05e15699c52f5f82d2"
+  },
+  "Coding.Infrastructure/Migrations/20260823045644_EnforceSingleCurrentKnowledgeGraphSnapshot.cs": {
+    "mtime": 1787461004.730922,
+    "seen": 1797187573.0225348,
+    "ast_hash": "2df06a84ba971e12c5dc0b02b6e3b6f9",
+    "semantic_hash": "2df06a84ba971e12c5dc0b02b6e3b6f9"
+  },
+  "Coding.Infrastructure/Migrations/20260823052529_AddAiDebuggingTimeline.Designer.cs": {
+    "mtime": 1787462730.0041447,
+    "seen": 1797187573.022568,
+    "ast_hash": "ecdc539b2dec3e604f7e79999e0bae2c",
+    "semantic_hash": "ecdc539b2dec3e604f7e79999e0bae2c"
+  },
+  "Coding.Infrastructure/Migrations/20260823052529_AddAiDebuggingTimeline.cs": {
+    "mtime": 1787462730.003628,
+    "seen": 1797187573.022599,
+    "ast_hash": "4a14220b4878b279bcee0bddc520824d",
+    "semantic_hash": "4a14220b4878b279bcee0bddc520824d"
+  },
+  "Coding.Infrastructure/Migrations/20260823060430_AddAutonomousTestAgent.Designer.cs": {
+    "mtime": 1787465070.6282973,
+    "seen": 1797187573.022625,
+    "ast_hash": "9d9f9df261f3fcaa57205a38261e657b",
+    "semantic_hash": "9d9f9df261f3fcaa57205a38261e657b"
+  },
+  "Coding.Infrastructure/Migrations/20260823060430_AddAutonomousTestAgent.cs": {
+    "mtime": 1787465070.627813,
+    "seen": 1797187573.022651,
+    "ast_hash": "63e03a082862c05b2bec817362256eb7",
+    "semantic_hash": "63e03a082862c05b2bec817362256eb7"
+  },
+  "Coding.Infrastructure/Migrations/20260823064650_AddScreenshotToCode.Designer.cs": {
+    "mtime": 1787467610.8195987,
+    "seen": 1797187573.022687,
+    "ast_hash": "de629db4bc43fe099c8a9c74ca96bc1e",
+    "semantic_hash": "de629db4bc43fe099c8a9c74ca96bc1e"
+  },
+  "Coding.Infrastructure/Migrations/20260823064650_AddScreenshotToCode.cs": {
+    "mtime": 1787467610.8192933,
+    "seen": 1797187573.022735,
+    "ast_hash": "6dc6289ce4e823644f384f603b15f9f4",
+    "semantic_hash": "6dc6289ce4e823644f384f603b15f9f4"
+  },
+  "Coding.Infrastructure/Migrations/20260823070118_AddAiUiGenerator.Designer.cs": {
+    "mtime": 1787468478.501854,
+    "seen": 1797187573.02277,
+    "ast_hash": "3a505067cc1ec770936f34c61950cdc8",
+    "semantic_hash": "3a505067cc1ec770936f34c61950cdc8"
+  },
+  "Coding.Infrastructure/Migrations/20260823070118_AddAiUiGenerator.cs": {
+    "mtime": 1787468478.5002146,
+    "seen": 1797187573.022809,
+    "ast_hash": "cace1575668ad6f22a7d76e1cc8c5b93",
+    "semantic_hash": "cace1575668ad6f22a7d76e1cc8c5b93"
+  },
+  "Coding.Infrastructure/Migrations/20260823072208_AddLiveRoomWorkshopTools.Designer.cs": {
+    "mtime": 1787469728.4143121,
+    "seen": 1797187573.02287,
+    "ast_hash": "ce7a6208a89e5df634082a90f97a5d5a",
+    "semantic_hash": "ce7a6208a89e5df634082a90f97a5d5a"
+  },
+  "Coding.Infrastructure/Migrations/20260823072208_AddLiveRoomWorkshopTools.cs": {
+    "mtime": 1787469728.4101436,
+    "seen": 1797187573.022922,
+    "ast_hash": "7db79882cb0941906455fd515e253250",
+    "semantic_hash": "7db79882cb0941906455fd515e253250"
+  },
+  "Coding.Infrastructure/Migrations/20260823073328_AddContentModeration.Designer.cs": {
+    "mtime": 1787470408.131764,
+    "seen": 1797187573.0229828,
+    "ast_hash": "f64ce7744c10b0b0b8650d833937fea9",
+    "semantic_hash": "f64ce7744c10b0b0b8650d833937fea9"
+  },
+  "Coding.Infrastructure/Migrations/20260823073328_AddContentModeration.cs": {
+    "mtime": 1787470408.1311169,
+    "seen": 1797187573.0230532,
+    "ast_hash": "ffbf078c2043b87109416eb4edf2b8fe",
+    "semantic_hash": "ffbf078c2043b87109416eb4edf2b8fe"
+  },
+  "Coding.Infrastructure/Migrations/20260823073615_EnforceSingleOpenContentReport.Designer.cs": {
+    "mtime": 1787470575.9043067,
+    "seen": 1797187573.0231118,
+    "ast_hash": "f528f9172451252e8ff590fd5d0c0e27",
+    "semantic_hash": "f528f9172451252e8ff590fd5d0c0e27"
+  },
+  "Coding.Infrastructure/Migrations/20260823073615_EnforceSingleOpenContentReport.cs": {
+    "mtime": 1787470575.903948,
+    "seen": 1797187573.023187,
+    "ast_hash": "6bd96f268d48241000ed732d1514fe4a",
+    "semantic_hash": "6bd96f268d48241000ed732d1514fe4a"
+  },
+  "Coding.Infrastructure/Migrations/20260823080601_AddSavedProjects.Designer.cs": {
+    "mtime": 1787472361.2937999,
+    "seen": 1797187573.023236,
+    "ast_hash": "48c0fed48e2163c381f66c612b4c8501",
+    "semantic_hash": "48c0fed48e2163c381f66c612b4c8501"
+  },
+  "Coding.Infrastructure/Migrations/20260823080601_AddSavedProjects.cs": {
+    "mtime": 1787472361.2932796,
+    "seen": 1797187573.0232818,
+    "ast_hash": "3e8e85357b6a2b157f9ec787e5b22a1f",
+    "semantic_hash": "3e8e85357b6a2b157f9ec787e5b22a1f"
+  },
+  "Coding.Infrastructure/Migrations/20260823081151_AddNotificationDeduplication.Designer.cs": {
+    "mtime": 1787472712.0535412,
+    "seen": 1797187573.02333,
+    "ast_hash": "ed52a5c7c7f8b4421b9541276ebef86b",
+    "semantic_hash": "ed52a5c7c7f8b4421b9541276ebef86b"
+  },
+  "Coding.Infrastructure/Migrations/20260823081151_AddNotificationDeduplication.cs": {
+    "mtime": 1787472712.0530314,
+    "seen": 1797187573.023374,
+    "ast_hash": "efbfe6277ddfa95884059f3653274de0",
+    "semantic_hash": "efbfe6277ddfa95884059f3653274de0"
+  },
+  "Coding.Infrastructure/Migrations/20260823081919_AddProjectViewAnalytics.Designer.cs": {
+    "mtime": 1787473159.112933,
+    "seen": 1797187573.023433,
+    "ast_hash": "00fa7e0c56956b0432a2f1a3fa551372",
+    "semantic_hash": "00fa7e0c56956b0432a2f1a3fa551372"
+  },
+  "Coding.Infrastructure/Migrations/20260823081919_AddProjectViewAnalytics.cs": {
+    "mtime": 1787473159.1110635,
+    "seen": 1797187573.023476,
+    "ast_hash": "d59416a18acf6377dfd2e550b4a56b8f",
+    "semantic_hash": "d59416a18acf6377dfd2e550b4a56b8f"
+  },
+  "Coding.Infrastructure/Migrations/20260823083335_HardenWorkspaceSchema.Designer.cs": {
+    "mtime": 1787474015.3524764,
+    "seen": 1797187573.0235221,
+    "ast_hash": "6623ac3682e090fbb82dffbfb02ba302",
+    "semantic_hash": "6623ac3682e090fbb82dffbfb02ba302"
+  },
+  "Coding.Infrastructure/Migrations/20260823083335_HardenWorkspaceSchema.cs": {
+    "mtime": 1787474040.8724694,
+    "seen": 1797187573.023552,
+    "ast_hash": "d8e009c8e1ea224a0ff7d045aea6c574",
+    "semantic_hash": "d8e009c8e1ea224a0ff7d045aea6c574"
+  },
+  "Coding.Infrastructure/Migrations/20260824062144_AddStaticDeployments.Designer.cs": {
+    "mtime": 1787552504.448168,
+    "seen": 1797187573.0235908,
+    "ast_hash": "9d80f5374455678619dc2d4406f7ae61",
+    "semantic_hash": "9d80f5374455678619dc2d4406f7ae61"
+  },
+  "Coding.Infrastructure/Migrations/20260824062144_AddStaticDeployments.cs": {
+    "mtime": 1787552504.4475458,
+    "seen": 1797187573.023635,
+    "ast_hash": "ed79b75fa6d0b4710b512e1c4d33e1e4",
+    "semantic_hash": "ed79b75fa6d0b4710b512e1c4d33e1e4"
+  },
+  "Coding.Infrastructure/Migrations/20260824183000_AddStripeSubscriptions.cs": {
+    "mtime": 1787580943.1841655,
+    "seen": 1797187573.023674,
+    "ast_hash": "e23327a1e0bbda5e0d87ff6b46f05e6c",
+    "semantic_hash": "e23327a1e0bbda5e0d87ff6b46f05e6c"
+  },
+  "Coding.Infrastructure/Migrations/20260825005048_AddProjectForkProvenance.Designer.cs": {
+    "mtime": 1787619048.3759437,
+    "seen": 1797187573.023714,
+    "ast_hash": "e338ae725187477921424f6eadb805af",
+    "semantic_hash": "e338ae725187477921424f6eadb805af"
+  },
+  "Coding.Infrastructure/Migrations/20260825005048_AddProjectForkProvenance.cs": {
+    "mtime": 1787619048.374853,
+    "seen": 1797187573.0237498,
+    "ast_hash": "2bf7988a523b7c7dae7798af498a174d",
+    "semantic_hash": "2bf7988a523b7c7dae7798af498a174d"
+  },
+  "Coding.Infrastructure/Migrations/20260831061430_AddProjectDatabaseMigrations.Designer.cs": {
+    "mtime": 1788156870.3986678,
+    "seen": 1797187573.023788,
+    "ast_hash": "4923bde1e1921616b2bc878fd4956949",
+    "semantic_hash": "4923bde1e1921616b2bc878fd4956949"
+  },
+  "Coding.Infrastructure/Migrations/20260831061430_AddProjectDatabaseMigrations.cs": {
+    "mtime": 1788156870.3977134,
+    "seen": 1797187573.0238268,
+    "ast_hash": "b3cc5b76e183bc8c5243d7cb8da38e25",
+    "semantic_hash": "b3cc5b76e183bc8c5243d7cb8da38e25"
+  },
+  "Coding.Infrastructure/Migrations/20260831062206_AddRefreshTokenFamilies.Designer.cs": {
+    "mtime": 1788157326.205133,
+    "seen": 1797187573.0238662,
+    "ast_hash": "c56dcf053292dde5ad9bb44354a941e8",
+    "semantic_hash": "c56dcf053292dde5ad9bb44354a941e8"
+  },
+  "Coding.Infrastructure/Migrations/20260831062206_AddRefreshTokenFamilies.cs": {
+    "mtime": 1788157326.204836,
+    "seen": 1797187573.0238998,
+    "ast_hash": "afa9b7d2ed75c359de9253e69974559f",
+    "semantic_hash": "afa9b7d2ed75c359de9253e69974559f"
+  },
+  "Coding.Infrastructure/Migrations/AppDbContextModelSnapshot.cs": {
+    "mtime": 1788157326.2078183,
+    "seen": 1797187573.023937,
+    "ast_hash": "1aeb8f7766e6c7aa75ec59af41511e1d",
+    "semantic_hash": "1aeb8f7766e6c7aa75ec59af41511e1d"
+  },
+  "Coding.Infrastructure/Moderation/ModerationHandlers.cs": {
+    "mtime": 1787470546.30717,
+    "seen": 1797187573.023972,
+    "ast_hash": "f62869c28d537baa42eb154ab89a6d5d",
+    "semantic_hash": "f62869c28d537baa42eb154ab89a6d5d"
+  },
+  "Coding.Infrastructure/Notifications/NotificationHandlers.cs": {
+    "mtime": 1787472782.2281415,
+    "seen": 1797187573.024002,
+    "ast_hash": "7672032d1e41c37e39f54da75922322c",
+    "semantic_hash": "7672032d1e41c37e39f54da75922322c"
+  },
+  "Coding.Infrastructure/Projects/ProjectDeadlineMonitorService.cs": {
+    "mtime": 1787426638.6851242,
+    "seen": 1797187573.024031,
+    "ast_hash": "7e5c6655bfebf579d9bc4097e6b1d68e",
+    "semantic_hash": "7e5c6655bfebf579d9bc4097e6b1d68e"
+  },
+  "Coding.Infrastructure/Projects/ProjectHandlers.cs": {
+    "mtime": 1788852227.848538,
+    "seen": 1797187573.024058,
+    "ast_hash": "b3c9aedf3da584e1e8f12021ea8c6d7d",
+    "semantic_hash": "b3c9aedf3da584e1e8f12021ea8c6d7d"
+  },
+  "Coding.Infrastructure/PullRequests/PullRequestHandlers.cs": {
+    "mtime": 1787428204.2122207,
+    "seen": 1797187573.024085,
+    "ast_hash": "3802bbd4d71fa6705d2e3e3df969bb92",
+    "semantic_hash": "3802bbd4d71fa6705d2e3e3df969bb92"
+  },
+  "Coding.Infrastructure/Repositories/BranchWorkspaceSynchronizer.cs": {
+    "mtime": 1787428891.4705865,
+    "seen": 1797187573.024113,
+    "ast_hash": "2b5ff026015822dff80dc0811c5cd8af",
+    "semantic_hash": "2b5ff026015822dff80dc0811c5cd8af"
+  },
+  "Coding.Infrastructure/Repositories/NativeGitRepositoryService.cs": {
+    "mtime": 1787474648.9385042,
+    "seen": 1797187573.024141,
+    "ast_hash": "ec0e96c240da423994f0746ace4bfb6a",
+    "semantic_hash": "ec0e96c240da423994f0746ace4bfb6a"
+  },
+  "Coding.Infrastructure/Repositories/ProjectRepositoryCoordinator.cs": {
+    "mtime": 1787429457.1427548,
+    "seen": 1797187573.0241668,
+    "ast_hash": "ba081e71e00ba655fa3160368110652f",
+    "semantic_hash": "ba081e71e00ba655fa3160368110652f"
+  },
+  "Coding.Infrastructure/Repositories/RepositoryHandlers.cs": {
+    "mtime": 1787435028.9321613,
+    "seen": 1797187573.024194,
+    "ast_hash": "b9c1c37418fb43fddacbcba43b667f62",
+    "semantic_hash": "b9c1c37418fb43fddacbcba43b667f62"
+  },
+  "Coding.Infrastructure/Runtime/ContainerRuntimeProvider.cs": {
+    "mtime": 1788176888.3473058,
+    "seen": 1797187573.024221,
+    "ast_hash": "b905d049a8196208663ca847837d2b1c",
+    "semantic_hash": "b905d049a8196208663ca847837d2b1c"
+  },
+  "Coding.Infrastructure/Saved/SavedHandlers.cs": {
+    "mtime": 1787472324.531378,
+    "seen": 1797187573.024249,
+    "ast_hash": "92f824aa5cd51e9884098b5f85dc48fc",
+    "semantic_hash": "92f824aa5cd51e9884098b5f85dc48fc"
+  },
+  "Coding.Infrastructure/ScreenshotToCode/ScreenshotCodePolicy.cs": {
+    "mtime": 1787467655.9729023,
+    "seen": 1797187573.024276,
+    "ast_hash": "9d763a3f0cab56e095f72e01c44ff0b5",
+    "semantic_hash": "9d763a3f0cab56e095f72e01c44ff0b5"
+  },
+  "Coding.Infrastructure/ScreenshotToCode/ScreenshotToCodeService.cs": {
+    "mtime": 1787473363.720713,
+    "seen": 1797187573.0243042,
+    "ast_hash": "08ae8a4be0803631377d6d68de951362",
+    "semantic_hash": "08ae8a4be0803631377d6d68de951362"
+  },
+  "Coding.Infrastructure/Search/GlobalSearchHandler.cs": {
+    "mtime": 1788155689.8223948,
+    "seen": 1797187573.024331,
+    "ast_hash": "767f2c0add39dce8ce6261231e60d7f0",
+    "semantic_hash": "767f2c0add39dce8ce6261231e60d7f0"
+  },
+  "Coding.Infrastructure/SocialFeed/SocialFeedHandlers.cs": {
+    "mtime": 1787472163.457609,
+    "seen": 1797187573.02436,
+    "ast_hash": "a8db540caa5d4cebe6349148a72591f0",
+    "semantic_hash": "a8db540caa5d4cebe6349148a72591f0"
+  },
+  "Coding.Infrastructure/UserSettings/LocalFileStorageService.cs": {
+    "mtime": 1784948057.653627,
+    "seen": 1797187573.0243871,
+    "ast_hash": "1983034583e7301d88a9442aea2e7ea8",
+    "semantic_hash": "1983034583e7301d88a9442aea2e7ea8"
+  },
+  "Coding.Infrastructure/UserSettings/UserSettingsHandlers.cs": {
+    "mtime": 1786536243.3529096,
+    "seen": 1797187573.024415,
+    "ast_hash": "878d58b5c8f5fd436f2c9fe25baf31b8",
+    "semantic_hash": "878d58b5c8f5fd436f2c9fe25baf31b8"
+  },
+  "Coding.Infrastructure/Users/ForkPublicProjectHandler.cs": {
+    "mtime": 1787619382.2352564,
+    "seen": 1797187573.0244422,
+    "ast_hash": "c9a9999d3134aa93bdd77fb9c1a3da3b",
+    "semantic_hash": "c9a9999d3134aa93bdd77fb9c1a3da3b"
+  },
+  "Coding.Infrastructure/Users/PublicUserIdGenerator.cs": {
+    "mtime": 1786357544.561037,
+    "seen": 1797187573.024485,
+    "ast_hash": "1a8491493a6f4818d9ef3b23241cfd61",
+    "semantic_hash": "1a8491493a6f4818d9ef3b23241cfd61"
+  },
+  "Coding.Infrastructure/Users/SocialAccessService.cs": {
+    "mtime": 1787425439.853138,
+    "seen": 1797187573.0245261,
+    "ast_hash": "82fa51d9a79cf0569303f9f67c031f6a",
+    "semantic_hash": "82fa51d9a79cf0569303f9f67c031f6a"
+  },
+  "Coding.Infrastructure/Users/UserDiscoveryHandlers.cs": {
+    "mtime": 1787473034.383422,
+    "seen": 1797187573.024554,
+    "ast_hash": "9e71b4d236f04cdaeefce80387dee6d3",
+    "semantic_hash": "9e71b4d236f04cdaeefce80387dee6d3"
+  },
+  "Coding.Infrastructure/Users/UserLookupService.cs": {
+    "mtime": 1788155689.8244107,
+    "seen": 1797187573.024584,
+    "ast_hash": "e5b49ae7ed93363f81144b9e8aa30188",
+    "semantic_hash": "e5b49ae7ed93363f81144b9e8aa30188"
+  }
+}

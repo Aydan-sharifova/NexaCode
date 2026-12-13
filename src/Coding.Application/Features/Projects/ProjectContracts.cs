@@ -15,6 +15,7 @@ public sealed record CreateProjectCommand(string Name, string? Description, stri
 public sealed record UpdateProjectCommand(Guid ProjectId, string Name, string? Description, string DefaultLanguage, bool IsPublic) : IRequest<ProjectDetails>;
 public sealed record DeleteProjectCommand(Guid ProjectId) : IRequest;
 public sealed record InviteProjectMemberCommand(Guid ProjectId, string Email, ProjectRole Role) : IRequest<CreatedInvitation>;
+public sealed record AddRegisteredProjectMemberCommand(Guid ProjectId, string PublicId, ProjectRole Role) : IRequest<ProjectMemberDetails>;
 public sealed record AcceptProjectInvitationCommand(string Token) : IRequest<Guid>;
 public sealed record RejectProjectInvitationCommand(string Token) : IRequest;
 public sealed record AcceptProjectInvitationByIdCommand(Guid InvitationId) : IRequest<Guid>;
@@ -80,6 +81,16 @@ public sealed class InviteProjectMemberValidator : AbstractValidator<InviteProje
         RuleFor(command => command.Email).NotEmpty().EmailAddress().MaximumLength(254);
         RuleFor(command => command.Role).Must(role => role is ProjectRole.Admin or ProjectRole.Maintainer or ProjectRole.Developer or ProjectRole.Viewer)
             .WithMessage("Invitations may grant Admin, Maintainer, Developer, or Viewer roles.");
+    }
+}
+
+public sealed class AddRegisteredProjectMemberValidator : AbstractValidator<AddRegisteredProjectMemberCommand>
+{
+    public AddRegisteredProjectMemberValidator()
+    {
+        RuleFor(command => command.ProjectId).NotEmpty();
+        RuleFor(command => command.PublicId).NotEmpty().MaximumLength(80);
+        RuleFor(command => command.Role).Must(role => role is ProjectRole.Admin or ProjectRole.Maintainer or ProjectRole.Developer or ProjectRole.Viewer);
     }
 }
 

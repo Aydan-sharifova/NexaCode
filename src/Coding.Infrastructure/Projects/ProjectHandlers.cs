@@ -208,6 +208,33 @@ public sealed class InviteProjectMemberHandler(
     }
 }
 
+public sealed class AddRegisteredProjectMemberHandler(
+    AppDbContext context,
+    ICurrentUser currentUser,
+    INotificationService notifications) : IRequestHandler<AddRegisteredProjectMemberCommand, ProjectMemberDetails>
+{
+    public async Task<ProjectMemberDetails> Handle(AddRegisteredProjectMemberCommand request, CancellationToken cancellationToken)
+    {
+        var currentRole = await ProjectAccess.RequireMemberAsync(context, request.ProjectId, currentUser.UserId, cancellationToken);
+        ProjectAccess.RequireManager(currentRole);
+        var user = await context.Users.SingleOrDefaultAsync(item => item.PublicId == request.PublicId && !item.IsDeleted, cancellationToken)
+            ?? throw new NotFoundException("Registered user not found.");
+        if (await context.ProjectMembers.AnyAsync(item => item.ProjectId == request.ProjectId && item.UserId == user.ID, cancellationToken))
+            throw new ConflictException("This user is already a project member.");
+
+        var member = new ProjectMember { ID = Guid.NewGuid(), ProjectId = request.ProjectId, UserId = user.ID, Role = request.Role, JoinedAt = DateTime.UtcNow, CreatAt = DateTime.UtcNow };
+        context.ProjectMembers.Add(member);
+        var channelId = await context.Conversations.Where(item => item.ProjectId == request.ProjectId).Select(item => (Guid?)item.ID).SingleOrDefaultAsync(cancellationToken);
+        if (channelId.HasValue)
+            context.ConversationParticipants.Add(new ConversationParticipant { ID = Guid.NewGuid(), ConversationId = channelId.Value, UserId = user.ID, JoinedAt = DateTime.UtcNow });
+        await context.SaveChangesAsync(cancellationToken);
+
+        var projectName = await context.Projects.Where(item => item.ID == request.ProjectId).Select(item => item.Name).SingleAsync(cancellationToken);
+        await notifications.CreateAsync(new CreateNotificationRequest(user.ID, NotificationType.Invitation, "Project access granted", $"You were added to {projectName}.", request.ProjectId, nameof(Project)), cancellationToken);
+        return new ProjectMemberDetails(user.ID, user.PublicId, $"{user.FirstName} {user.LastName}".Trim(), user.Email, user.AvatarUrl, member.Role, member.JoinedAt);
+    }
+}
+
 public sealed class AcceptProjectInvitationHandler(AppDbContext context, ICurrentUser currentUser) : IRequestHandler<AcceptProjectInvitationCommand, Guid>
 {
     public async Task<Guid> Handle(AcceptProjectInvitationCommand request, CancellationToken cancellationToken)

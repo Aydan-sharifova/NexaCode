@@ -42,6 +42,10 @@ public sealed class ProjectController(ISender sender) : ControllerBase
     [HttpGet("{projectId:guid}/members")]
     public Task<IReadOnlyList<ProjectMemberDetails>> Members(Guid projectId, CancellationToken cancellationToken) => sender.Send(new ListProjectMembersQuery(projectId), cancellationToken);
 
+    [HttpPost("{projectId:guid}/members")]
+    public Task<ProjectMemberDetails> AddMember(Guid projectId, AddProjectMemberRequest request, CancellationToken cancellationToken) =>
+        sender.Send(new AddRegisteredProjectMemberCommand(projectId, request.PublicId, request.Role), cancellationToken);
+
     [HttpDelete("{projectId:guid}/members/{userId:guid}")]
     public async Task<IActionResult> RemoveMember(Guid projectId, Guid userId, CancellationToken cancellationToken) { await sender.Send(new RemoveProjectMemberCommand(projectId, userId), cancellationToken); return NoContent(); }
 
@@ -83,6 +87,7 @@ public sealed class ProjectController(ISender sender) : ControllerBase
 public sealed record CreateProjectRequest(string Name, string? Description, string DefaultLanguage, bool IsPublic, DateTime? DeadlineAt);
 public sealed record UpdateProjectRequest(string Name, string? Description, string DefaultLanguage, bool IsPublic);
 public sealed record InviteMemberRequest(string Email, ProjectRole Role);
+public sealed record AddProjectMemberRequest(string PublicId, ProjectRole Role);
 public sealed record ChangeRoleRequest(ProjectRole Role);
 public sealed record TransferOwnershipRequest(Guid NewOwnerId);
 public sealed record InvitationTokenRequest(string Token);

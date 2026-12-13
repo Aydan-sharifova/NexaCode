@@ -8,6 +8,7 @@ export const projectApi = {
   update: (id: string, input: ProjectInput) => apiClient.put<ProjectDetails>(`/projects/${id}`, input),
   remove: (id: string) => apiClient.delete<void>(`/projects/${id}`),
   members: (id: string) => apiClient.get<ProjectMember[]>(`/projects/${id}/members`),
+  addMember: (id: string, publicId: string, role: Exclude<ProjectRole, "Owner">) => apiClient.post<ProjectMember>(`/projects/${id}/members`, { publicId, role }),
   invitations: (id: string) => apiClient.get<ProjectInvitation[]>(`/projects/${id}/invitations`),
   invite: (id: string, email: string, role: Exclude<ProjectRole, "Owner">) => apiClient.post<{ id: string; token: string; expiresAt: string }>(`/projects/${id}/invitations`, { email, role }),
   changeRole: (id: string, userId: string, role: Exclude<ProjectRole, "Owner">) => apiClient.put<void>(`/projects/${id}/members/${userId}/role`, { role }),
