@@ -67,8 +67,8 @@ public sealed class ChangeProjectLifecycleValidator : AbstractValidator<ChangePr
     {
         RuleFor(command => command.ProjectId).NotEmpty();
         RuleFor(command => command.Status)
-            .Must(status => status is ProjectStatus.Active or ProjectStatus.Suspended or ProjectStatus.Archived)
-            .WithMessage("A project can only be activated, suspended, or archived through this action.");
+            .Must(status => status is ProjectStatus.Active or ProjectStatus.Suspended or ProjectStatus.Archived or ProjectStatus.Completed)
+            .WithMessage("A project can only be activated, suspended, completed, or archived through this action.");
     }
 }
 

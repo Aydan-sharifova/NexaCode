@@ -8,5 +8,6 @@ public enum ProjectStatus
     DeadlineExpired = 3,
     Suspended = 4,
     Archived = 5,
-    Deleted = 6
+    Deleted = 6,
+    Completed = 7
 }

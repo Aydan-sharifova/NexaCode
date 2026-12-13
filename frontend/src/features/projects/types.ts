@@ -1,5 +1,5 @@
 export type ProjectRole = "Owner" | "Admin" | "Maintainer" | "Developer" | "Viewer";
-export type ProjectStatus = "Draft" | "Active" | "DeadlineSoon" | "DeadlineExpired" | "Suspended" | "Archived" | "Deleted";
+export type ProjectStatus = "Draft" | "Active" | "DeadlineSoon" | "DeadlineExpired" | "Suspended" | "Archived" | "Deleted" | "Completed";
 
 export interface ProjectListItem { id: string; name: string; description?: string; defaultLanguage: string; isPublic: boolean; currentUserRole: ProjectRole; memberCount: number; createdAt: string; updatedAt?: string; deadlineAt?: string; status: ProjectStatus; isReadOnly: boolean; }
 export interface ProjectDetails { id: string; name: string; description?: string; defaultLanguage: string; isPublic: boolean; ownerId: string; currentUserRole: ProjectRole; createdAt: string; updatedAt?: string; deadlineAt?: string; status: ProjectStatus; isReadOnly: boolean; }
